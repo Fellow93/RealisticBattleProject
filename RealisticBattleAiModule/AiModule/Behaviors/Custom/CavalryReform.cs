@@ -151,7 +151,7 @@ namespace RBMAI
                 }
             }
 
-            BuildCandidates(formation, target, targetAt, dir, main);
+            BuildCandidates(formation, target, targetAt, dir, main, us);
             int best = -1;
             for (int i = 0; i < _candidates.Count; i++)
             {
@@ -273,7 +273,7 @@ namespace RBMAI
             }
         }
 
-        private void BuildCandidates(Formation formation, Formation target, Vec2 targetAt, Vec2 dir, Formation main)
+        private void BuildCandidates(Formation formation, Formation target, Vec2 targetAt, Vec2 dir, Formation main, Vec2 us)
         {
             _candidates.Clear();
             Footprint targetPrint;
@@ -282,9 +282,13 @@ namespace RBMAI
                 targetPrint = Footprint.Circle(targetAt, MathF.Max(target.Width, target.Depth) * 0.5f);
             }
             Vec2 far = targetPrint.Centre + dir * targetPrint.ExtentAlong(dir);
-            foreach (float d in ThroughDistances)
+            // A charge that stalled in front of the target does not regroup beyond it: the ride went into the block.
+            if (Vec2.DotProduct(targetAt - us, dir) <= 0f)
             {
-                Add(Kind.Through, far + dir * d, targetAt);
+                foreach (float d in ThroughDistances)
+                {
+                    Add(Kind.Through, far + dir * d, targetAt);
+                }
             }
             Vec2 left = new Vec2(-dir.y, dir.x);
             float across = targetPrint.ExtentAlong(left);

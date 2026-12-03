@@ -510,6 +510,13 @@ namespace RBMAI
                 lastFlipTime = now;
                 return true;
             }
+
+            // Riders cannot shoot to their right, so a Right orbit is only a way out: it is left again once the last
+            // flip is FlipCooldownSeconds old. Does not restart the cooldown, so a Left that blocks again flips at once.
+            public bool MayReturnLeft(float now)
+            {
+                return rotationDirection == RotationDirection.Right && now - lastFlipTime >= FlipCooldownSeconds;
+            }
         }
 
         private const float FlipCooldownSeconds = 10f;
@@ -1679,14 +1686,18 @@ namespace RBMAI
                             // (The ground is not read here: a terrain orbit round the side's open-ground centre was
                             // tried on smart-tactics and removed 2026-10-22, user: "orbiting should not be based on
                             // terrain".)
+                            // Back to Left (the side they can shoot from) as soon as it is open again.
+                            if (rotationDirection.MayReturnLeft(now)
+                                && FindUsableOrbit(__instance.Formation, orbitTarget, distance, ownSpeed, myPosition, RotationDirection.Left, position2, out _, out bool leftUsable) == null
+                                && leftUsable)
+                            {
+                                rotationDirection.rotationDirection = RotationDirection.Left;
+                                mode = "FLIP";
+                            }
                             Formation danger = FindUsableOrbit(__instance.Formation, orbitTarget, distance, ownSpeed, myPosition, rotationDirection.rotationDirection, position2, out Vec2 orbitPoint, out bool usable);
                             bool blocked = danger != null || !usable;
-                            if (blocked && rotationDirection.TryFlip(now))
-                            {
-                                mode = "FLIP";
-                                danger = FindUsableOrbit(__instance.Formation, orbitTarget, distance, ownSpeed, myPosition, rotationDirection.rotationDirection, position2, out orbitPoint, out usable);
-                                blocked = danger != null || !usable;
-                            }
+                            // A foot formation in the way is circled before the orbit is reversed: reversing put the
+                            // target on the riders' right, where they cannot shoot.
                             if (blocked && danger != null && !IsMounted(danger) && rotationDirection.TrySwitchTarget(now))
                             {
                                 mode = "SWITCH";
@@ -1694,6 +1705,12 @@ namespace RBMAI
                                 orbitTargetStorage[__instance.Formation] = orbitTarget;
                                 distance = OrbitRing(__instance.Formation, orbitTarget, maxRing);
                                 OrbitAround(orbitTarget, distance, ownSpeed, out targetCenter);
+                                danger = FindUsableOrbit(__instance.Formation, orbitTarget, distance, ownSpeed, myPosition, rotationDirection.rotationDirection, position2, out orbitPoint, out usable);
+                                blocked = danger != null || !usable;
+                            }
+                            if (blocked && rotationDirection.TryFlip(now))
+                            {
+                                mode = "FLIP";
                                 danger = FindUsableOrbit(__instance.Formation, orbitTarget, distance, ownSpeed, myPosition, rotationDirection.rotationDirection, position2, out orbitPoint, out usable);
                                 blocked = danger != null || !usable;
                             }

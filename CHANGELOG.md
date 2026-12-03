@@ -2,6 +2,10 @@
 
 ## v4.8.5 (changes since v4.8.4)
 
+### AI
+- Fixed: AI horse archers spent long stretches circling with the enemy on their right, where they cannot shoot. They now go back to circling with the enemy on their bow side as soon as that way is open again, and when another enemy foot formation is in the way they circle round it instead of turning back. Thanks to D.C.Michael for the log analysis.
+- AI cavalry whose charge stalled in front of an enemy formation no longer tries to regroup on the far side of it, which could leave the riders pressing into the enemy line. They regroup to a side or behind their own line, or charge again.
+
 ### Campaign
 - Villages now pay the player half of what they used to for anything you sell them. Selling in a village paid the bound town's price without the trip there, which was exploitable. Buying from villages and all town prices are unchanged.
 
