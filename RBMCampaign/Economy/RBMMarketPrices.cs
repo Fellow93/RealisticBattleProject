@@ -870,12 +870,20 @@ namespace RBMCampaign
                     ref __result, out __state);
             }
 
-            private static void Postfix(EquipmentElement itemRosterElement, bool isSelling, ref int __result,
-                bool __state)
+            private static void Postfix(EquipmentElement itemRosterElement, MobileParty tradingParty,
+                bool isSelling, ref int __result, bool __state)
             {
                 if (__state)
                 {
                     FloorAskPrice(itemRosterElement, isSelling, ref __result);
+                }
+
+                // A village quotes its town's price without the trip there, so the player selling to it
+                // gets half: otherwise every village is a town market with no travel cost.
+                if (isSelling && RBMConfig.RBMConfig.rbmCampaignEnabled && tradingParty != null
+                    && tradingParty.IsMainParty)
+                {
+                    __result = Math.Max(1, __result / 2);
                 }
             }
         }

@@ -2,6 +2,9 @@
 
 ## v4.8.4 (changes since v4.8.3)
 
+### Campaign
+- Villages now pay the player half of what they used to for anything you sell them. Selling in a village paid the bound town's price without the trip there, which was exploitable. Buying from villages and all town prices are unchanged.
+
 ### AI
 - With only the AI module on (Combat off), AI archers and crossbowmen use the unmodded game's aiming error, so both judge their shooting range as in the unmodded game.
 - Fixed (Combat on): an AI crossbowman with a loaded crossbow could loose at a newly picked target beyond his bolt's reach, and one down to his last loaded bolt ignored the reach limit entirely.

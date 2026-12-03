@@ -553,7 +553,9 @@ self-limiting where a daily convoy is not.
 This is a **replacement**, not a ratio: the price is rebuilt as `base value × factor × spread`, where
 the spread is the party's own trade margin (Trade skill and perks, from vanilla's `GetTradePenalty` with
 no merchant) and every other vanilla term — supply/demand, war markups, caravan and village spreads —
-is dropped. A village's trade screen quotes the same price, read off its bound town. Goods outside the
+is dropped. A village's trade screen quotes the same price, read off its bound town — except that the
+*player selling* to a village is paid half of it (every item, modelled or not; `VillageScarcityPricePatch`
+postfix), since a village otherwise pays a town's price with no trip to the town. Goods outside the
 model (war gear, horses, anything with no local sink) keep vanilla's price, except that a buyer never
 pays below base value.
 
