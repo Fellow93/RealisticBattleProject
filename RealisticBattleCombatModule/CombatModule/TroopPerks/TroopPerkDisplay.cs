@@ -86,7 +86,7 @@ namespace RBMCombat
                     }
                     // Shaped like vanilla's skills block above it: blank row, header, rundown separator, rows.
                     propertyBasedTooltipVM.AddProperty("", "");
-                    propertyBasedTooltipVM.AddProperty("", new TextObject("{=RBM_TROOP_PERKS_001}Perks").ToString());
+                    propertyBasedTooltipVM.AddProperty("", new TextObject("{=Avy8Gua1}Perks").ToString());
                     propertyBasedTooltipVM.AddProperty("", "", 0, TooltipProperty.TooltipPropertyFlags.RundownSeperator);
                     bool extended = propertyBasedTooltipVM.IsExtended;
                     foreach (PerkObject perk in perks)

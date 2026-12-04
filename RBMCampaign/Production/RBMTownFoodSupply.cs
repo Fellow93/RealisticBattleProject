@@ -1158,7 +1158,7 @@ namespace RBMCampaign
 
         private static readonly TextObject MarketFoodText = new TextObject("{=RBM_FOOD_MARKET}Market food");
         private static readonly TextObject FoodShortageText = new TextObject("{=RBM_FOOD_SHORTAGE}Unmet rations");
-        private static readonly TextObject FarmlandsText = new TextObject("{=RBM_FOOD_FARMLANDS}Farmlands");
-        private static readonly TextObject PrisonersText = new TextObject("{=RBM_FOOD_PRISONERS}Prisoners");
+        private static readonly TextObject FarmlandsText = new TextObject("{=l4eZqegY}Farmlands");
+        private static readonly TextObject PrisonersText = new TextObject("{=N6QTvjMf}Prisoners");
     }
 }

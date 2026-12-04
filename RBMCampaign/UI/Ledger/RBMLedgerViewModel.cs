@@ -41,7 +41,7 @@ namespace RBMCampaign
             _townGroups = new MBBindingList<RBMLedgerTownGroupVM>();
             _factionGroups = new MBBindingList<RBMLedgerFactionGroupVM>();
             TitleText = new TextObject("{=RBM_LEDGER_TITLE}RBM Ledger").ToString();
-            CloseText = new TextObject("{=RBM_LEDGER_CLOSE}Close").ToString();
+            CloseText = new TextObject("{=yQtzabbe}Close").ToString();
             BuildVillages();
             BuildTowns();
             // The player's gold record (RBMClanFinanceLedger), read once as the screen opens.
@@ -59,12 +59,12 @@ namespace RBMCampaign
                 new TextObject("{=RBM_LEDGER_TAB_OVERVIEW}Overview").ToString(),
                 new TextObject("{=RBM_LEDGER_PLACEHOLDER}This tab is not implemented yet. Statistics will appear here.").ToString());
             AddTab(TabVillages,
-                new TextObject("{=RBM_LEDGER_TAB_VILLAGES}Villages").ToString(),
-                new TextObject("{=RBM_LEDGER_TAB_VILLAGES}Villages").ToString(),
+                new TextObject("{=bC5aMfG0}Villages").ToString(),
+                new TextObject("{=bC5aMfG0}Villages").ToString(),
                 string.Empty);
             AddTab(TabTowns,
-                new TextObject("{=RBM_LEDGER_TAB_TOWNS}Towns").ToString(),
-                new TextObject("{=RBM_LEDGER_TAB_TOWNS}Towns").ToString(),
+                new TextObject("{=ebbyLN2i}Towns").ToString(),
+                new TextObject("{=ebbyLN2i}Towns").ToString(),
                 string.Empty);
             AddTab(TabClanFinances,
                 new TextObject("{=RBM_LEDGER_TAB_CLAN_FINANCES}Clan finances").ToString(),

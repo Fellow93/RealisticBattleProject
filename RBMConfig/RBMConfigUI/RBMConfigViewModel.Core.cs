@@ -915,7 +915,7 @@ namespace RBMConfig
                     new TextObject("{=RBM_RESTART_001}Restart Required").ToString(),
                     new TextObject("{=RBM_RESTART_002}RBM Combat was changed. Everything else takes effect the next time you start or load a game, but RBM's spear and weapon animation parameters are only read when Bannerlord starts. Restart the game for them to match the new setting.").ToString(),
                     true, false,
-                    new TextObject("{=RBM_RESTART_003}OK").ToString(), null,
+                    new TextObject("{=yS7PvrTD}OK").ToString(), null,
                     null, null));
             }
         }

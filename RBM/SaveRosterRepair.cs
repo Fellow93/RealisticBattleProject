@@ -3,6 +3,7 @@ using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.CampaignSystem.Roster;
 using TaleWorlds.CampaignSystem.Settlements;
 using TaleWorlds.Library;
+using TaleWorlds.Localization;
 using TaleWorlds.ObjectSystem;
 
 namespace RBM
@@ -46,7 +47,8 @@ namespace RBM
             if (repaired > 0)
             {
                 InformationManager.DisplayMessage(new InformationMessage(
-                    "RBM: repaired " + repaired + " corrupted troop stack(s) in this save.", Colors.Yellow));
+                    new TextObject("{=RBM_SAVE_ROSTER_REPAIRED}RBM: repaired {COUNT} corrupted troop stack(s) in this save.")
+                        .SetTextVariable("COUNT", repaired).ToString(), Colors.Yellow));
             }
         }
 
