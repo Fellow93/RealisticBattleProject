@@ -96,7 +96,6 @@
 	<string id="RBM_STR_002" text="L'infanterie est en train de flanquer." />
 	<string id="RBM_STR_003" text="Les archers sont en escarmouche depuis les flancs." />
 	<string id="RBM_STR_004" text="La cavalerie forme un coin volant devant l'infanterie." />
-	<string id="RBM_STR_005" text="Escarmouche" />
 	<string id="RBM_STR_006" text="Faire des attaques et retraites sur l'ennemi." />
 	<string id="RBM_STR_007" text="Charger l'ennemi" />
 	<string id="RBM_STR_008" text="Escarmouche depuis le flanc {SIDE_STRING}" />
@@ -190,8 +189,6 @@
 	<string id="RBM_GLA_005" text="Petites haches de lancer" />
 	<!-- RBMCombat_head_armors.xml Strings -->
 	<string id="RBM_HEA_001" text="Casque de garde noble" />
-	<!-- RBMCombat_horse_armors.xml Strings -->
-	<string id="RBM_HAR_001" text="Bardiche lamellaire" />
 	<!-- RBMCombat_item_modifiers.xml Strings -->
 	<string id="RBM_MOD_001" text="endommagé" />
 	<string id="RBM_MOD_002" text="très endommagé" />
