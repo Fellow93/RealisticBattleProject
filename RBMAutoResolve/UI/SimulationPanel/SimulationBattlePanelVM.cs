@@ -552,14 +552,13 @@ namespace RBMAutoResolve
             return new TextObject(verbs[Math.Abs(counter) % verbs.Length]);
         }
 
-        // "[ATK] Name" / "[DEF] Name" — the side tag and the name as one translatable unit.
-        private static string Tagged(bool isAttacker, string name)
+        // Keep the name nested so the surrounding sentence can apply grammatical case.
+        private static TextObject Tagged(bool isAttacker, TextObject name)
         {
             TextObject text = isAttacker
                 ? new TextObject("{=RBM_SIM_TAG_ATK}[ATK] {NAME}")
                 : new TextObject("{=RBM_SIM_TAG_DEF}[DEF] {NAME}");
-            text.SetTextVariable("NAME", name);
-            return text.ToString();
+            return text.SetTextVariable("NAME", name);
         }
 
         private void EmitRoundHardestHit()
@@ -872,14 +871,11 @@ namespace RBMAutoResolve
             bool playerIsStriker = hit.Striker != null && hit.Striker.IsPlayerCharacter;
             bool playerIsStruck = hit.Struck != null && hit.Struck.IsPlayerCharacter;
 
-            string playerName = playerIsStriker
-                ? (hit.Striker.Name != null ? hit.Striker.Name.ToString() : YouName())
-                : (hit.Struck.Name != null ? hit.Struck.Name.ToString() : YouName());
-            string playerTagged = Tagged(playerIsStriker ? hit.StrikerIsAttacker : !hit.StrikerIsAttacker, playerName);
             CharacterObject playerChar = playerIsStriker ? hit.Striker : hit.Struck;
-
-            string otherName = playerIsStriker ? TroopName(hit.Struck) : TroopName(hit.Striker);
-            string otherTagged = Tagged(playerIsStriker ? !hit.StrikerIsAttacker : hit.StrikerIsAttacker, otherName);
+            bool playerIsAttacker = playerIsStriker ? hit.StrikerIsAttacker : !hit.StrikerIsAttacker;
+            TextObject playerTagged = Tagged(playerIsAttacker, playerChar.Name ?? YouName());
+            TextObject otherName = TroopName(playerIsStriker ? hit.Struck : hit.Striker);
+            TextObject otherTagged = Tagged(!playerIsAttacker, otherName);
 
             if (hit.Evaded || hit.Closing)
             {
@@ -950,10 +946,10 @@ namespace RBMAutoResolve
 
         private void EmitHeroCasualty(HitRecord hit)
         {
-            string victimName = hit.Struck.Name != null ? hit.Struck.Name.ToString() : ALordName();
-            string killerName = hit.Striker != null
+            TextObject victimName = hit.Struck.Name ?? ALordName();
+            TextObject killerName = hit.Striker != null
                 ? TroopName(hit.Striker)
-                : new TextObject("{=RBM_SIM_NAME_UNKNOWN_ASSAILANT}an unknown assailant").ToString();
+                : new TextObject("{=RBM_SIM_NAME_UNKNOWN_ASSAILANT}an unknown assailant");
 
             TextObject rest;
             if (hit.Braced)
@@ -1006,12 +1002,12 @@ namespace RBMAutoResolve
 
         private void EmitHeroDefense(HitRecord hit)
         {
-            string heroName = hit.Struck.Name != null ? hit.Struck.Name.ToString() : ALordName();
-            string attackerName = hit.Striker != null
+            TextObject heroName = hit.Struck.Name ?? ALordName();
+            TextObject attackerName = hit.Striker != null
                 ? TroopName(hit.Striker)
-                : new TextObject("{=RBM_SIM_NAME_AN_ATTACKER}an attacker").ToString();
-            string heroTagged = Tagged(!hit.StrikerIsAttacker, heroName);
-            string attackerFull = Tagged(hit.StrikerIsAttacker, attackerName);
+                : new TextObject("{=RBM_SIM_NAME_AN_ATTACKER}an attacker");
+            TextObject heroTagged = Tagged(!hit.StrikerIsAttacker, heroName);
+            TextObject attackerFull = Tagged(hit.StrikerIsAttacker, attackerName);
 
             if (hit.Defense == "riposte")
             {
@@ -1046,8 +1042,8 @@ namespace RBMAutoResolve
 
         private void EmitHeroKill(HitRecord hit)
         {
-            string heroName = hit.Striker.Name != null ? hit.Striker.Name.ToString() : ALordName();
-            string victimName = TroopName(hit.Struck);
+            TextObject heroName = hit.Striker.Name ?? ALordName();
+            TextObject victimName = TroopName(hit.Struck);
 
             bool ranged = hit.Phase == "shoot" || hit.Phase == "throw";
             string[] pool = ranged ? HeroKillFlavor_Ranged : HeroKillFlavor_Melee;
@@ -1069,7 +1065,7 @@ namespace RBMAutoResolve
 
         private void EmitHeroHeadshot(HitRecord hit)
         {
-            string heroName = hit.Struck.Name != null ? hit.Struck.Name.ToString() : ALordName();
+            TextObject heroName = hit.Struck.Name ?? ALordName();
             int dmg = (int)hit.FinalDamage;
             AddHeroEvent(Tagged(!hit.StrikerIsAttacker, heroName),
                 PickFlavor(HeadshotFlavor).ToString() + " " + DmgText(dmg), "hero",
@@ -1087,8 +1083,8 @@ namespace RBMAutoResolve
 
         private void EmitHeroSniped(HitRecord hit)
         {
-            string heroName = hit.Striker.Name != null ? hit.Striker.Name.ToString() : ALordName();
-            string victimName = TroopName(hit.Struck);
+            TextObject heroName = hit.Striker.Name ?? ALordName();
+            TextObject victimName = TroopName(hit.Struck);
             int dmg = (int)hit.FinalDamage;
             TextObject rest = PickFlavor(HeroSnipeFlavor);
             rest.SetTextVariable("VICTIM", Tagged(!hit.StrikerIsAttacker, victimName));
@@ -1263,37 +1259,38 @@ namespace RBMAutoResolve
             _events.Add(new SimulationEventItemVM(message, eventType));
         }
 
-        private void AddHeroEvent(string heroName, string rest, string eventType,
+        private void AddHeroEvent(TextObject taggedHeroName, string rest, string eventType,
             CharacterObject heroCharacter = null)
         {
             bool isPlayer = heroCharacter != null && heroCharacter.IsPlayerCharacter;
+            string heroName = taggedHeroName.ToString();
             _events.Add(new SimulationEventItemVM(heroName + rest, eventType, heroName, rest, isPlayer));
         }
 
-        private static string TroopName(CharacterObject troop)
+        private static TextObject TroopName(CharacterObject troop)
         {
             if (troop == null)
             {
-                return new TextObject("{=RBM_SIM_NAME_UNKNOWN_SOLDIER}an unknown soldier").ToString();
+                return new TextObject("{=RBM_SIM_NAME_UNKNOWN_SOLDIER}an unknown soldier");
             }
             if (troop.Name != null)
             {
-                return troop.Name.ToString();
+                return troop.Name;
             }
             return troop.IsHero
-                ? new TextObject("{=RBM_SIM_NAME_A_LORD}a lord").ToString()
-                : new TextObject("{=RBM_SIM_NAME_A_SOLDIER}a soldier").ToString();
+                ? new TextObject("{=RBM_SIM_NAME_A_LORD}a lord")
+                : new TextObject("{=RBM_SIM_NAME_A_SOLDIER}a soldier");
         }
 
         // Fallback names for a nameless hero at the start of a line, and for the player.
-        private static string ALordName()
+        private static TextObject ALordName()
         {
-            return new TextObject("{=RBM_SIM_NAME_A_LORD_START}A lord").ToString();
+            return new TextObject("{=RBM_SIM_NAME_A_LORD_START}A lord");
         }
 
-        private static string YouName()
+        private static TextObject YouName()
         {
-            return new TextObject("{=RBM_SIM_NAME_YOU}You").ToString();
+            return new TextObject("{=RBM_SIM_NAME_YOU}You");
         }
 
         private static string GetSideName(MapEventSide side)
