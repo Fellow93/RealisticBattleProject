@@ -6,7 +6,8 @@ namespace RBMTournament
     {
         public static void DoPatching(ref Harmony rbmtournamentHarmony)
         {
-            rbmtournamentHarmony.PatchAll();
+            // Pass the assembly, as RBMCombatPatcher does: a bare PatchAll() can patch the inlining caller's assembly instead.
+            rbmtournamentHarmony.PatchAll(typeof(RBMTournamentPatcher).Assembly);
         }
     }
 }
