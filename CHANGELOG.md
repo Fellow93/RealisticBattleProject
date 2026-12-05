@@ -2,6 +2,9 @@
 
 ## v4.8.5 (changes since v4.8.4)
 
+### Combat
+- Fixed: in some builds of the mod the Combat and Tournament modules loaded but changed nothing, so with RBM Combat on, damage and armour behaved as in the unmodded game and the armour penetration messages never appeared. If that was your game, combat will feel very different after this update, as intended. Thanks to agasi-pogosian-september for finding and fixing it.
+
 ### AI
 - Fixed: AI horse archers spent long stretches circling with the enemy on their right, where they cannot shoot. They now go back to circling with the enemy on their bow side as soon as that way is open again, and when another enemy foot formation is in the way they circle round it instead of turning back. Thanks to D.C.Michael for the log analysis.
 - AI cavalry whose charge stalled in front of an enemy formation no longer tries to regroup on the far side of it, which could leave the riders pressing into the enemy line. They regroup to a side or behind their own line, or charge again.
