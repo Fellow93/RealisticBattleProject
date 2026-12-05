@@ -320,7 +320,7 @@ namespace RBMCampaign
         private static readonly TextObject OverflowText = new TextObject("{=RBM_militia_overflow}Disbanding excess");
 
         /// <summary>The extra intake a fief's Barracks lodgings allow.</summary>
-        private static readonly TextObject BarracksText = new TextObject("{=RBM_militia_barracks}Barracks");
+        private static readonly TextObject BarracksText = new TextObject("{=x2B0OjhI}Barracks");
 
         /// <summary>The pay factor for a militiaman of this settlement -- see the wage-factor table.</summary>
         private static float MilitiaWageFactor(Settlement settlement)

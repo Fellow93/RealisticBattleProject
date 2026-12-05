@@ -236,7 +236,7 @@
     </Pieces>
   </CraftedItem>
   
-  <CraftedItem id="sturgia_polearm_1_t5" name="{=160aqzPm}Warrazor" crafting_template="TwoHandedPolearm" culture="Culture.sturgia">
+  <CraftedItem id="sturgia_polearm_1_t5" name="{=RBM_LAN_021}Warrazor" crafting_template="TwoHandedPolearm" culture="Culture.sturgia">
     <Pieces>
       <Piece id="spear_blade_43" Type="Blade" scale_factor="90" />
       <Piece id="spear_banner_1"
@@ -606,7 +606,7 @@
 <!-- #sails -->  
   	<CraftedItem
 		id="imperial_throwing_spear_1_t4_2"
-		name="{=rkqaCud5}Heavy Pilum"
+		name="{=RBM_LAN_020}Heavy Pilum"
 		is_merchandise="true"
 		culture="Culture.empire"
 		modifier_group="spear_dart_throwing"

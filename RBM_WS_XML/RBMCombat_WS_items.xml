@@ -116,7 +116,7 @@
 	</Item>
 	<Item
 		id="heavy_gambeson_armor"
-		name="{=dpHDIwKz}Mariner Leather Gambeson"
+		name="{=RBM_WS_007}Mariner Leather Gambeson"
 		mesh="heavy_gambeson_armor"
 		culture="Culture.nord"
 		weight="5.5"
@@ -573,7 +573,7 @@
 	
 	<Item
 		id="berserker_helmet_reinforced"
-		name="{=1RpDRgLe}Berserker Reinforced Cloak"
+		name="{=RBM_WS_005}Berserker Reinforced Cloak"
 		subtype="berserker_helmet_reinforced"
 		mesh="berserker_helmet_reinforced"
 		culture="Culture.nord"
@@ -1790,7 +1790,7 @@
 	</Item>
 	<Item
 		id="nord_king_armor_b"
-		name="{=QELt180J}Gilded Noble Armor"
+		name="{=RBM_WS_006}Gilded Noble Armor"
 		mesh="nord_king_armor_b"
 		culture="Culture.nord"
 		weight="21"

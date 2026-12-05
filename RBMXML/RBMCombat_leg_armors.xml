@@ -218,7 +218,7 @@
 		</ItemComponent>
 		<Flags/>
 	</Item>
-	<Item id="northern_plated_boots" name="{=18ZFPXsO}Huscarl Plated Boots" mesh="sturgia_plate_boot" culture="Culture.sturgia" weight="2.9" appearance="3" Type="LegArmor">
+	<Item id="northern_plated_boots" name="{=RBM_LEG_001}Huscarl Plated Boots" mesh="sturgia_plate_boot" culture="Culture.sturgia" weight="2.9" appearance="3" Type="LegArmor">
 		<ItemComponent>
 			<Armor leg_armor="60" covers_legs="true" modifier_group="plate" material_type="Plate"/>
 		</ItemComponent>

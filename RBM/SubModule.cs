@@ -191,7 +191,12 @@ namespace RBM
                         if (missionScreen.InputManager.IsKeyPressed(InputKey.V))
                         {
                             Mission.Current.SetFastForwardingFromUI(!Mission.Current.IsFastForward);
-                            InformationManager.DisplayMessage(new InformationMessage("Vroom = " + Mission.Current.IsFastForward, Color.FromUint(4282569842u)));
+                            TextObject status = new TextObject(Mission.Current.IsFastForward
+                                ? "{=tsPjK1Ke}Enabled"
+                                : "{=1JlzQIXE}Disabled");
+                            InformationManager.DisplayMessage(new InformationMessage(
+                                new TextObject("{=RBM_FAST_FORWARD_STATUS}Vroom = {STATUS}")
+                                    .SetTextVariable("STATUS", status).ToString(), Color.FromUint(4282569842u)));
                         }
                         //if (missionScreen.InputManager.IsKeyPressed(InputKey.Numpad2))
                         //{
@@ -287,7 +292,11 @@ namespace RBM
             // and XSLT are skipped; only the flavour Nord patrols remain). Only nag when it matters.
             if (isWSActive && isRBMActive && !isRBMWSActive && RBMConfig.RBMConfig.rbmCombatEnabled)
             {
-                InformationManager.ShowInquiry(new InquiryData("RBM War Sails submodule is missing!", "RBM War Sails submod is required when using both RBM and the War Sails DLC. Please install and enable the RBM War Sails submod to avoid potential issues, like Nords having no weapons etc.", true, false, "OK", "OK", null, null), false, true);
+                string ok = new TextObject("{=yS7PvrTD}OK").ToString();
+                InformationManager.ShowInquiry(new InquiryData(
+                    new TextObject("{=RBM_WS_MISSING_TITLE}RBM War Sails submodule is missing!").ToString(),
+                    new TextObject("{=RBM_WS_MISSING_DESCRIPTION}RBM War Sails submod is required when using both RBM and the War Sails DLC. Please install and enable the RBM War Sails submod to avoid potential issues, like Nords having no weapons etc.").ToString(),
+                    true, false, ok, ok, null, null), false, true);
             }
             // Where TaleWorlds register theirs, and for the same reason: the tooltip registry has to know what draws
             // an RBMPowerTooltipData before the first hover can ask for one.

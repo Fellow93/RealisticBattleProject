@@ -909,7 +909,7 @@
 
 	<CraftingPiece
 		id="spear_handle_19_2"
-		name="{=!}Heavy Pilum Handle"
+		name="{=RBM_CLA_007}Heavy Pilum Handle"
 		tier="4"
 		piece_type="Handle"
 		mesh="spear_handle_13"

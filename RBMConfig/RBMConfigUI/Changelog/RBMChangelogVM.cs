@@ -43,7 +43,7 @@ namespace RBMConfig
         {
             base.RefreshValues();
             TitleText = new TextObject("{=RBM_CHG_001}RBM Changelog").ToString();
-            CloseText = new TextObject("{=RBM_CHG_002}Close").ToString();
+            CloseText = new TextObject("{=yQtzabbe}Close").ToString();
         }
 
         // The page sits in a one-item list so each selection builds a fresh scroll panel, which starts at the top.

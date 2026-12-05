@@ -357,12 +357,12 @@
          is_siege_map="true"></Scene>  lvl 1, 2 and 3 done
 		 
   <Scene id="empire_castle_f"
-         name="{=9on9e5m7}Ataconia Castle"
+         name="{=Settlements.Settlement.name.castle_EN6}Ataconia Castle"
          terrain="Plain"
          is_siege_map="true"></Scene>  lvl 1, 2 and 3 done
 		 
   <Scene id="empire_castle_g"
-         name="{=9on9e5m7}Mecalovea Castle"
+         name="{=Settlements.Settlement.name.castle_EN9}Mecalovea Castle"
          terrain="Plain"
          is_siege_map="true"></Scene>  lvl 1, 2 and 3 done
 </CustomBattleScenes>

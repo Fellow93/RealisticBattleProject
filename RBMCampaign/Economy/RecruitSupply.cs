@@ -376,7 +376,7 @@ namespace RBMCampaign
         }
 
         private static readonly TextObject EnlistmentLine = new TextObject("{=RBM_CON_111}Enlistment");
-        private static readonly TextObject GearLine = new TextObject("{=RBM_recruit_gear}Equipment");
+        private static readonly TextObject GearLine = new TextObject("{=nDNOn5o2}Equipment");
         private static readonly TextObject OutsiderTitheLine = new TextObject("{=RBM_recruit_tithe}Foreign levy");
 
         // ------------------------------------------------------------------ the market that supplies a place

@@ -344,7 +344,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true" Civilian="true"/>
 	</Item>
-	<Item id="battania_dress_c" name="{=DMciP5z3}Tartan Long Dress" mesh="battania_dress_c" culture="Culture.battania" weight="0.7" Type="BodyArmor" appearance="1">
+	<Item id="battania_dress_c" name="{=RBM_ARM_011}Tartan Long Dress" mesh="battania_dress_c" culture="Culture.battania" weight="0.7" Type="BodyArmor" appearance="1">
 		<ItemComponent>
 			<Armor body_armor="8" leg_armor="8" covers_body="true" modifier_group="cloth_unarmoured" material_type="Cloth" has_gender_variations="true" arm_armor="6"/>
 		</ItemComponent>
@@ -998,7 +998,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="sturgian_chainmale_shortsleeve" name="{=eHyxxxoK}Huscarl Hauberk" mesh="sturgian_chainmale_shortsleeve" culture="Culture.sturgia" weight="8.3" Type="BodyArmor" appearance="1.8" difficulty="0" subtype="body_armor">
+	<Item id="sturgian_chainmale_shortsleeve" name="{=RBM_ARM_012}Huscarl Hauberk" mesh="sturgian_chainmale_shortsleeve" culture="Culture.sturgia" weight="8.3" Type="BodyArmor" appearance="1.8" difficulty="0" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="35" leg_armor="33" covers_body="true" modifier_group="chain" material_type="Chainmail" has_gender_variations="true" arm_armor="29"/>
 		</ItemComponent>
@@ -1010,7 +1010,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="northern_lamellar_armor" name="{=hXB6gvD2}Light Lamellar Shirt" mesh="sturgia_costume_h" culture="Culture.sturgia" weight="1.9" Type="BodyArmor" appearance="1.6" difficulty="0" subtype="body_armor">
+	<Item id="northern_lamellar_armor" name="{=RBM_ARM_010}Light Lamellar Shirt" mesh="sturgia_costume_h" culture="Culture.sturgia" weight="1.9" Type="BodyArmor" appearance="1.6" difficulty="0" subtype="body_armor">
 		<ItemComponent>
 			<Armor body_armor="36" leg_armor="20" covers_body="true" modifier_group="plate" material_type="Plate" has_gender_variations="true" arm_armor="12"/>
 		</ItemComponent>

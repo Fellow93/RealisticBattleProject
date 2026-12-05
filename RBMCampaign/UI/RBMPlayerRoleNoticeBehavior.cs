@@ -118,7 +118,8 @@ namespace RBMCampaign
                 return;
             }
             InformationManager.ShowInquiry(new InquiryData(title.ToString(),
-                string.Join("\n\n", lines.ConvertAll(l => l.ToString())), true, false, "OK", null, null, null), true, true);
+                string.Join("\n\n", lines.ConvertAll(l => l.ToString())), true, false,
+                new TextObject("{=yS7PvrTD}OK").ToString(), null, null, null), true, true);
         }
     }
 }
