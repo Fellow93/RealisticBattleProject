@@ -8,6 +8,7 @@
 ### Campaign
 - Fixed: a crash when opening a troop screen (reported on a castle garrison) that listed a character with no upgrade data.
 - Fixed ("AI Lords Buy Equipment"): a lord riding a camel, an elephant or a modded mount (such as the dragons in Realm of Thrones) could buy a horse harness, which floated beside the mount on the map and crashed the game when the battle loaded. Lords now only buy barding made for the animal they ride and keep to the same kind of mount. A lord already wearing the wrong harness takes it off at his next town visit. Thanks to Ashbee464 and kace for the reports.
+- Fixed (War Sails): a supply caravan crossing the sea was given a single ship whatever its size, so it was overcrowded, crawled along and was easy prey. It now sails with the same fleet as the culture's trade convoys, with extra ships added until the guards and cargo fit. Caravans already at sea in a saved game get the extra ships when they set off on their next leg. Thanks to kace for the report.
 
 ## v4.8.5 (changes since v4.8.4)
 

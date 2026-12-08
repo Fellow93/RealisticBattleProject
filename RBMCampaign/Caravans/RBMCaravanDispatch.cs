@@ -781,10 +781,11 @@ namespace RBMCampaign
         }
 
         /// <summary>
-        /// Ensures a caravan can cross water: if it has no ship yet it is given one from the culture's hulls
-        /// and its land access is (re)confirmed, so it becomes a hybrid that sails the crossings and walks
-        /// the rest. Returns whether the party ended up naval-capable. The ship is transferred for free --
-        /// no gold moves -- and dies with the caravan when it dissolves.
+        /// Ensures a caravan can cross water: if it has no ship yet it is given the fleet of the culture's
+        /// own sea-convoy template and its land access is (re)confirmed, so it becomes a hybrid that sails
+        /// the crossings and walks the rest. Hulls are then added until the fleet seats the guards and holds
+        /// the cargo -- an overmanned or overburdened fleet crawls. Returns whether the party ended up
+        /// naval-capable. Ships are transferred for free and die with the caravan when it dissolves.
         /// </summary>
         private static bool EnsureNaval(MobileParty caravan, CultureObject culture)
         {
@@ -792,19 +793,52 @@ namespace RBMCampaign
             {
                 return false;
             }
-            if (caravan.HasNavalNavigationCapability)
-            {
-                return true; // already carries a ship (e.g. granted on the outbound leg)
-            }
             ShipHull hull = (culture != null && culture.AvailableShipHulls != null && culture.AvailableShipHulls.Count > 0)
                 ? culture.AvailableShipHulls[0] : null;
             if (hull == null)
             {
-                return false;
+                return caravan.HasNavalNavigationCapability;
             }
-            ChangeShipOwnerAction.ApplyByTransferring(caravan.Party, new Ship(hull));
-            caravan.SetLandNavigationAccess(true); // keep the land fallback -- a hybrid, not a water-only party
+            if (!caravan.HasNavalNavigationCapability)
+            {
+                PartyTemplateObject convoy = culture.CaravanPartyTemplates != null
+                    ? culture.CaravanPartyTemplates.GetRandomElementWithPredicate<PartyTemplateObject>(x => x.ShipHulls.Count > 0)
+                    : null;
+                if (convoy != null)
+                {
+                    foreach (Ship ship in Campaign.Current.Models.PartySizeLimitModel.FindAppropriateInitialShipsForMobileParty(caravan, convoy))
+                    {
+                        ChangeShipOwnerAction.ApplyByTransferring(caravan.Party, ship);
+                    }
+                }
+                if (caravan.Ships.Count == 0)
+                {
+                    ChangeShipOwnerAction.ApplyByTransferring(caravan.Party, new Ship(hull));
+                }
+                caravan.SetLandNavigationAccess(true); // keep the land fallback -- a hybrid, not a water-only party
+            }
+            // Also runs for a caravan that already sails, so one-ship caravans from older saves are topped up.
+            while (caravan.Ships.Count < MaxCaravanShips && FleetTooSmall(caravan))
+            {
+                ChangeShipOwnerAction.ApplyByTransferring(caravan.Party, new Ship(hull));
+            }
             return caravan.HasNavalNavigationCapability;
+        }
+
+        // More than 3 ships starts the game's fleet-size speed penalty, so the top-up stops soon after.
+        private const int MaxCaravanShips = 5;
+
+        /// <summary>Whether the fleet is overmanned or overburdened at sea -- the two things that slow it.</summary>
+        private static bool FleetTooSmall(MobileParty caravan)
+        {
+            int seats = 0;
+            foreach (Ship ship in caravan.Ships)
+            {
+                seats += ship.TotalCrewCapacity;
+            }
+            var inv = Campaign.Current.Models.InventoryCapacityModel;
+            return caravan.MemberRoster.TotalManCount > seats
+                || inv.CalculateTotalWeightCarried(caravan, true).ResultNumber > inv.CalculateInventoryCapacity(caravan, true).ResultNumber;
         }
 
         /// <summary>Units a town can spare of a good while keeping <see cref="KeepDays"/> for itself.</summary>
