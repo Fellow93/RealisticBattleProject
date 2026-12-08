@@ -12,6 +12,9 @@
 - Fixed: when a lone rider hit an infantry formation that was marching and rode off, the handful of men sent after him never returned. They stood where they were for the rest of the battle, and each new hit-and-run left another group behind. They now give up the chase a few seconds after the rider is gone (after 25 seconds at the latest), rejoin their formation and fight normally again. Thanks to Ihor for the report and the analysis.
 - Fixed: two-handed troops that also carry a shield and throwing weapons (Nord Warfang, Nord Hearthguard and the like) kept swapping between javelin and shield and their two-handed weapon while their formation was ordered to hold fire. Under hold fire they now keep the two-handed weapon in hand. Thanks to Mr Igloo for the report.
 
+### General
+- Fixed: a crash when a tournament match ended while fast-forward (Ctrl+V) was on and the next match did not start right away. Thanks to Sir Tanselot for the report and the analysis.
+
 ### Campaign
 - Fixed: a crash when opening a troop screen (reported on a castle garrison) that listed a character with no upgrade data.
 - Fixed ("AI Lords Buy Equipment"): a lord riding a camel, an elephant or a modded mount (such as the dragons in Realm of Thrones) could buy a horse harness, which floated beside the mount on the map and crashed the game when the battle loaded. Lords now only buy barding made for the animal they ride and keep to the same kind of mount. A lord already wearing the wrong harness takes it off at his next town visit. Thanks to Ashbee464 and kace for the reports.

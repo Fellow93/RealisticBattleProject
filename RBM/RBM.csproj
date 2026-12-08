@@ -288,6 +288,7 @@
     <Compile Include="CustomBattlePreset.cs" />
     <Compile Include="NativeParameterGate.cs" />
     <Compile Include="PatrolReplenishGuard.cs" />
+    <Compile Include="SpectatorCameraGuard.cs" />
     <Compile Include="SaveRosterRepair.cs" />
     <Compile Include="SaveEntryLengthRepair.cs" />
     <Compile Include="XmlLoadingPatches.cs" />
