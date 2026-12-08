@@ -329,13 +329,18 @@ namespace RBMAI
                 }
                 _throwingSlotMask = throwingMask;
 
-                bool canShieldPosture = _profile == SignatureWeaponGrip.Profile.NoShieldThrowOnly && _shieldSlot >= 0 &&
+                // Hold fire: the engine takes the throwing weapon out of his hand itself, so forcing it back in made him
+                // swap between javelin + shield and the two-hander without end. He keeps the two-hander instead.
+                Formation formation = Agent.Formation;
+                bool holdFire = formation != null && formation.FiringOrder.OrderEnum == FiringOrder.RangedWeaponUsageOrderEnum.HoldYourFire;
+
+                bool canShieldPosture = !holdFire && _profile == SignatureWeaponGrip.Profile.NoShieldThrowOnly && _shieldSlot >= 0 &&
                     firstThrowingSlot >= 0 && !Agent.HasMount && !Agent.Equipment[(EquipmentIndex)_shieldSlot].IsEmpty;
 
                 Agent target = Agent.GetTargetAgent();
                 bool hasTarget = target != null && target.IsActive();
                 float distance = hasTarget ? Agent.Position.Distance(target.Position) : float.MaxValue;
-                bool inThrowWindow = hasTarget && distance >= ThrowWindowMin && (distance <= ThrowWindowMax || Agent.HasMount);
+                bool inThrowWindow = !holdFire && hasTarget && distance >= ThrowWindowMin && (distance <= ThrowWindowMax || Agent.HasMount);
                 if (canShieldPosture)
                 {
                     // Two-hander at once when the target is close; back to the shield (the default, also with no
