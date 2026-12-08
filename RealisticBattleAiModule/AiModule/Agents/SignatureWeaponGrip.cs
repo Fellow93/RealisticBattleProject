@@ -56,7 +56,6 @@ namespace RBMAI
                     case "khuzait_heavy_lancer":
                     case "druzhinnik":
                     case "druzhinnik_champion":
-                    case "aserai_vanguard_faris":
                     case "eleftheroi_tier_1":
                     case "eleftheroi_tier_2":
                     case "eleftheroi_tier_3":

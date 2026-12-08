@@ -5,8 +5,10 @@
 ### Combat
 - Fixed: in some builds of the mod the Combat and Tournament modules loaded but changed nothing, so with RBM Combat on, damage and armour behaved as in the unmodded game and the armour penetration messages never appeared. If that was your game, combat will feel very different after this update, as intended. Thanks to agasi-pogosian-september for finding and fixing it.
 - Fixed: the Saddle Horse still had a fixed price of 140 while the other pack animals (Sumpter Horse, Mule, Pack Camel) were priced by RBM's formula, which made it several times cheaper than them in every market. It is now priced the same way as the rest. Thanks to VacheDeMer for the report.
+- Fixed: five "Shoulder Strapped" round shields (Decorated, Highland, Large, Heavy and Reinforced Large) hung on the back instead of on the shoulder like the other shoulder strapped shields.
 
 ### Battle AI
+- Fixed: Aserai Vanguard Faris held their lance in both hands with the shield left on the back, and kept re-drawing the lance. They now fight with lance and shield, and throw their javelins as other javelin cavalry does.
 - Fixed: when a lone rider hit an infantry formation that was marching and rode off, the handful of men sent after him never returned. They stood where they were for the rest of the battle, and each new hit-and-run left another group behind. They now give up the chase a few seconds after the rider is gone (after 25 seconds at the latest), rejoin their formation and fight normally again. Thanks to Ihor for the report and the analysis.
 - Fixed: two-handed troops that also carry a shield and throwing weapons (Nord Warfang, Nord Hearthguard and the like) kept swapping between javelin and shield and their two-handed weapon while their formation was ordered to hold fire. Under hold fire they now keep the two-handed weapon in hand. Thanks to Mr Igloo for the report.
 
