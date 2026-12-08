@@ -1144,7 +1144,6 @@
         item_category="sumpter_horse"
         difficulty="0"
         weight="420"
-        value="140"
         Type="Horse">
     <ItemComponent>
       <Horse monster="Monster.horse" maneuver="50" speed="40" charge_damage="8" body_length="102" is_mountable="true" is_pack_animal="true" extra_health="0" modifier_group="horse">
