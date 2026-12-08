@@ -1,4 +1,6 @@
 using HarmonyLib;
+using TaleWorlds.CampaignSystem;
+using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.CampaignSystem.ViewModelCollection.ClanManagement;
 using TaleWorlds.CampaignSystem.ViewModelCollection.ClanManagement.Categories;
 using TaleWorlds.Core;
@@ -39,6 +41,22 @@ namespace RBMCampaign
             GameTexts.SetVariable("CURRENT", __instance.Caravans.Count);
             __instance.CaravansText = GameTexts.FindText("str_clan_caravans").ToString();
             __instance.RefreshTotalExpense();
+        }
+    }
+
+    /// <summary>
+    /// Keeps RBM supply caravans out of the map's auto-tracking: the game pins every caravan of the
+    /// player clan, so a player with many towns had the map covered in markers.
+    /// </summary>
+    [HarmonyPatch(typeof(MapTrackerManager), "ShouldAutoAddTrackerForParty")]
+    internal static class SupplyCaravanMapTrackerPatch
+    {
+        private static void Postfix(MobileParty party, ref bool __result)
+        {
+            if (__result && RBMConfig.RBMConfig.rbmCampaignEnabled && RBMCaravanRegister.IsManaged(party))
+            {
+                __result = false;
+            }
         }
     }
 }
