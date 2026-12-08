@@ -799,11 +799,14 @@
 	<string id="RBM_LEDGER_SRC_GARRISON_FOOD" text="Garrison food" />
 	<string id="RBM_LEDGER_SRC_GARRISON_RECRUIT" text="Garrison recruit kit" />
 	<string id="RBM_LEDGER_SRC_GARRISON_LEVY" text="Garrison men levied by lords" />
+	<string id="RBM_LEDGER_SRC_GARRISON_SUBSIDY" text="Garrison subsidy" />
 	<string id="RBM_LEDGER_SRC_MILITIA" text="Militia upkeep" />
 	<string id="RBM_LEDGER_SRC_PATROL" text="Patrol upkeep" />
 	<string id="RBM_LEDGER_SRC_PATROL_RECRUIT" text="Patrol kit" />
 	<string id="RBM_LEDGER_SRC_ADMIN" text="Administration" />
 	<string id="RBM_LEDGER_SRC_CONSTRUCTION" text="Construction" />
+	<string id="RBM_LEDGER_SRC_BUILD_MATERIALS" text="Build materials" />
+	<string id="RBM_LEDGER_SRC_CONSTRUCTION_TOOLS" text="Construction tools" />
 	<string id="RBM_LEDGER_SRC_BOOST" text="Construction labour" />
 	<string id="RBM_LEDGER_SRC_RECRUIT" text="Recruit fees" />
 	<string id="RBM_LEDGER_SRC_TOWN_ARMS" text="Volunteer kit" />
@@ -814,7 +817,10 @@
 	<string id="RBM_LEDGER_SRC_CARAVAN_INVEST" text="Caravan investment" />
 	<string id="RBM_LEDGER_SRC_CARAVAN_REPAY" text="Caravan repayment" />
 	<string id="RBM_LEDGER_SRC_WEALTH_TAX" text="Wealth tax" />
+	<string id="RBM_LEDGER_SRC_MINTING" text="Minting" />
+	<string id="RBM_LEDGER_SRC_NOTABLE_WEALTH" text="Notable wealth" />
 	<string id="RBM_LEDGER_SRC_RANSOM" text="Prisoner ransom" />
+	<string id="RBM_LEDGER_SRC_PRISON_LABOUR" text="Prison labour" />
 	<string id="RBM_LEDGER_SRC_EXECUTION" text="Executed captives' kit" />
 	<string id="RBM_LEDGER_SRC_WORKSHOP_WAGES" text="Workshop wages" />
 	<string id="RBM_LEDGER_SRC_CASTLE_INCOME" text="Castle income" />
