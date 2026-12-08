@@ -5,6 +5,9 @@
 ### Combat
 - Fixed: in some builds of the mod the Combat and Tournament modules loaded but changed nothing, so with RBM Combat on, damage and armour behaved as in the unmodded game and the armour penetration messages never appeared. If that was your game, combat will feel very different after this update, as intended. Thanks to agasi-pogosian-september for finding and fixing it.
 
+### Battle AI
+- Fixed: when a lone rider hit an infantry formation that was marching and rode off, the handful of men sent after him never returned. They stood where they were for the rest of the battle, and each new hit-and-run left another group behind. They now give up the chase a few seconds after the rider is gone (after 25 seconds at the latest), rejoin their formation and fight normally again. Thanks to Ihor for the report and the analysis.
+
 ### Campaign
 - Fixed: a crash when opening a troop screen (reported on a castle garrison) that listed a character with no upgrade data.
 - Fixed ("AI Lords Buy Equipment"): a lord riding a camel, an elephant or a modded mount (such as the dragons in Realm of Thrones) could buy a horse harness, which floated beside the mount on the map and crashed the game when the battle loaded. Lords now only buy barding made for the animal they ride and keep to the same kind of mount. A lord already wearing the wrong harness takes it off at his next town visit. Thanks to Ashbee464 and kace for the reports.
