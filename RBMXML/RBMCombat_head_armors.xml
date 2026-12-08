@@ -398,7 +398,7 @@
 		</ItemComponent>
 		<Flags/>
 	</Item>
-	<Item id="padded_leather_cape" name="{=SHZ0P7Iu}Padded Leather Cape" mesh="shoulder_padding_cape" culture="Culture.vlandia" weight="1" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
+	<Item id="padded_leather_cape" name="{=RBM_HEA_007}Padded Leather Cape" mesh="shoulder_padding_cape" culture="Culture.vlandia" weight="1" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
 			<Armor head_armor="31" body_armor="0" has_gender_variations="false" hair_cover_type="type2" modifier_group="leather" material_type="Leather" stealth_factor="10" />
 		</ItemComponent>
@@ -458,7 +458,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="khuzait_crown" name="{=noqT1MMC}Ornate Steel Cap" mesh="khuzait_crown" culture="Culture.khuzait" weight="1.4" appearance="8" Type="HeadArmor" difficulty="0" subtype="head_armor" is_merchandise="false">
+	<Item id="khuzait_crown" name="{=RBM_HEA_008}Ornate Steel Cap" mesh="khuzait_crown" culture="Culture.khuzait" weight="1.4" appearance="8" Type="HeadArmor" difficulty="0" subtype="head_armor" is_merchandise="false">
 		<ItemComponent>
 			<Armor head_armor="45" body_armor="0" has_gender_variations="false" hair_cover_type="type1" modifier_group="plate" material_type="Plate" beard_cover_type="none"/>
 		</ItemComponent>
@@ -1184,7 +1184,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="southern_lord_helmet" name="{=GdM7iaV9}Lordly Steel Cap" mesh="aserai_lord_helmet_c" culture="Culture.aserai" weight="3.9" appearance="4.2" Type="HeadArmor" difficulty="0" subtype="head_armor">
+	<Item id="southern_lord_helmet" name="{=RBM_HEA_006}Lordly Steel Cap" mesh="aserai_lord_helmet_c" culture="Culture.aserai" weight="3.9" appearance="4.2" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
 			<Armor head_armor="100" body_armor="22" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="type4"/>
 		</ItemComponent>
@@ -1388,7 +1388,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="eastern_vendel_helmet" name="{=OrMbh1dn}Heavy Closed Lancer Helmet" mesh="khuzait_helmet_m" culture="Culture.khuzait" weight="4" appearance="3.55" Type="HeadArmor">
+	<Item id="eastern_vendel_helmet" name="{=RBM_HEA_002}Heavy Closed Lancer Helmet" mesh="khuzait_helmet_m" culture="Culture.khuzait" weight="4" appearance="3.55" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="106" body_armor="65" arm_armor="40" has_gender_variations="false" hair_cover_type="type3" modifier_group="chain" material_type="Plate" beard_cover_type="all"/>
 		</ItemComponent>
@@ -1436,13 +1436,13 @@
 		</ItemComponent>
 		<Flags/>
 	</Item>
-	<Item id="imperial_goggled_helmet" name="{=xJTfOqD6}Goggled Closed Cataphract Helmet" mesh="imperial_helmet" culture="Culture.empire" weight="4.2" appearance="2.6" Type="HeadArmor">
+	<Item id="imperial_goggled_helmet" name="{=RBM_HEA_003}Goggled Closed Cataphract Helmet" mesh="imperial_helmet" culture="Culture.empire" weight="4.2" appearance="2.6" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="144" body_armor="82" arm_armor="45" has_gender_variations="false" hair_cover_type="all" modifier_group="chain" material_type="Plate" beard_cover_type="all"/>
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="lendman_helmet_over_full_mail" name="{=lawHibbG}Closed Warlord Helmet over Full Mail" mesh="sturgia_helmet_h" culture="Culture.sturgia" weight="4.3" appearance="3" Type="HeadArmor">
+	<Item id="lendman_helmet_over_full_mail" name="{=RBM_HEA_004}Closed Warlord Helmet over Full Mail" mesh="sturgia_helmet_h" culture="Culture.sturgia" weight="4.3" appearance="3" Type="HeadArmor">
 		<ItemComponent>
 			<Armor head_armor="127" body_armor="84" arm_armor="45" has_gender_variations="false" hair_cover_type="all" modifier_group="chain" material_type="Plate" beard_cover_type="all"/>
 		</ItemComponent>
@@ -1526,7 +1526,7 @@
 		</ItemComponent>
 		<Flags UseTeamColor="true"/>
 	</Item>
-	<Item id="vlandian_faceguard_helmet_a" name="{=axaK9y6E}Knight Helmet with Steel Faceguard" mesh="vlandian_faceguard_helmet_a" culture="Culture.vlandia" weight="2.2" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
+	<Item id="vlandian_faceguard_helmet_a" name="{=RBM_HEA_005}Knight Helmet with Steel Faceguard" mesh="vlandian_faceguard_helmet_a" culture="Culture.vlandia" weight="2.2" appearance="1" Type="HeadArmor" difficulty="0" subtype="head_armor">
 		<ItemComponent>
 			<Armor head_armor="90" body_armor="90" has_gender_variations="false" hair_cover_type="all" modifier_group="plate" material_type="Plate" beard_cover_type="all"/>
 		</ItemComponent>

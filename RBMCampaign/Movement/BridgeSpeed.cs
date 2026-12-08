@@ -20,7 +20,7 @@ namespace RBMCampaign
         // Vanilla's ford penalty, mirrored to cancel it exactly (ExplainedNumber factors add up).
         private const float FordPenalty = 0.3f;
 
-        private static readonly TextObject BridgeText = new TextObject("{=RBM_BRIDGE_SPEED}Bridge");
+        private static readonly TextObject BridgeText = new TextObject("{=kCMGJl1W}Bridge");
 
         [HarmonyPatch(typeof(DefaultPartySpeedCalculatingModel), nameof(DefaultPartySpeedCalculatingModel.CalculateFinalSpeed))]
         private static class CalculateFinalSpeedPatch

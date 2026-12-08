@@ -886,7 +886,9 @@ namespace RBMCampaign
                 foreach (var kv in ordered)
                 {
                     float perDay = kv.Value * hearth * mult;
-                    list.Add(new TooltipProperty(kv.Key.Name.ToString(), perDay.ToString("0.##") + " /day", 0));
+                    string dailyOutput = new TextObject("{=RBM_fief_hint_village_output}{OUTPUT} /day")
+                        .SetTextVariable("OUTPUT", perDay.ToString("0.##")).ToString();
+                    list.Add(new TooltipProperty(kv.Key.Name.ToString(), dailyOutput, 0));
                 }
 
                 list.Add(new TooltipProperty("", string.Empty, 0, false, TooltipProperty.TooltipPropertyFlags.RundownSeperator));
@@ -898,6 +900,6 @@ namespace RBMCampaign
             }
         }
 
-        private static readonly TextObject WarehouseText = new TextObject("{=RBM_VILLAGE_WAREHOUSE}Warehouse");
+        private static readonly TextObject WarehouseText = new TextObject("{=anTRftmb}Warehouse");
     }
 }

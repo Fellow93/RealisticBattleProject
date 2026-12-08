@@ -15,7 +15,7 @@
 	<string id="str_formation_ai_behavior_text.RBMBehaviorArcherStand" text="{=RBM_STR_027}{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are standing their ground and shooting." />
 	<string id="str_formation_ai_behavior_text.RBMBehaviorFollowCavalry" text="{=RBM_STR_028}{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are following the cavalry." />
 	<string id="str_formation_ai_sergeant_instruction_behavior_text.RBMBehaviorHorseArcherSkirmish" text="{=RBM_STR_022}Circle the enemy and shoot" />
-	<string id="str_formation_ai_sergeant_instruction_behavior_text.RBMBehaviorArcherSkirmish" text="{=RBM_STR_005}Skirmish" />
+	<string id="str_formation_ai_sergeant_instruction_behavior_text.RBMBehaviorArcherSkirmish" text="{=skirmishOrder}Skirmish" />
 	<string id="str_formation_ai_sergeant_instruction_behavior_text.RBMBehaviorForwardSkirmish" text="{=RBM_STR_006}Do hit and run on enemy." />
 	<string id="str_formation_ai_sergeant_instruction_behavior_text.RBMBehaviorInfantryAttackFlank" text="{=8UFjXbbW}Flank{?IS_GENERAL_SIDE}{?} from {SIDE_STRING} side{\?}" />
 	<string id="str_formation_ai_sergeant_instruction_behavior_text.RBMBehaviorCavalryCharge" text="{=RBM_STR_007}Charge at enemy" />

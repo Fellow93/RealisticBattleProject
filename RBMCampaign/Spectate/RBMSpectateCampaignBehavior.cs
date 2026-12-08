@@ -183,7 +183,8 @@ namespace RBMCampaign
                 catch (Exception exception)
                 {
                     InformationManager.DisplayMessage(new InformationMessage(
-                        "RBM: could not open the spectated battle. " + exception.Message));
+                        new TextObject("{=RBM_SPECTATE_OPEN_FAILED}RBM: could not open the spectated battle. {DETAIL}")
+                            .SetTextVariable("DETAIL", exception.Message).ToString()));
                 }
             };
         }

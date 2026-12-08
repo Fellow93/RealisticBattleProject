@@ -51,8 +51,8 @@
 	<string id="RBM_COM_004" text="Pommel" />
 	<string id="RBM_COM_005" text="Face hit!" />
 	<string id="RBM_COM_006" text="Face hit!" />
-	<string id="RBM_COM_007" text="Under shoulder hit" />
-	<string id="RBM_COM_008" text="Under shoulder hit" />
+	<string id="RBM_COM_007" text="Under shoulder hit!" />
+	<string id="RBM_COM_008" text="Under shoulder hit!" />
 	<string id="RBM_COM_009" text="Ideal Ammo Weight Range/Damage, grams: " />
 	<string id="RBM_COM_010" text="Initial Missile Speed, m/s: " />
 	<string id="RBM_COM_011" text="Draw weight with modifier: " />
@@ -182,7 +182,6 @@
 		<string id="RBM_SPOILS_033" text="Your men pick over the battle site and pocket {AMOUNT} in spoils." />
 		<string id="RBM_SPOILS_034" text="Your men strip the executed captive's kit and split {AMOUNT} in spoils." />
 		<string id="RBM_UPGCAP_TITLE" text="Upgrade Budget / Day" />
-	<string id="RBM_UPGCAP_UNLIMITED" text="Unlimited" />
 	<string id="RBM_militia_unpaid" text="Cannot be paid" />
 	<string id="RBM_militia_overcap" text="Over muster" />
 	<string id="RBM_militia_unarmed" text="Cannot be armed" />
@@ -190,11 +189,8 @@
 	<string id="RBM_militia_prosperous" text="Prosperous citizens" />
 	<string id="RBM_militia_hardcap" text="Full muster" />
 	<string id="RBM_militia_overflow" text="Disbanding excess" />
-	<string id="RBM_militia_barracks" text="Barracks" />
 	<string id="RBM_militia_base_caps" text="Base (soft cap {SOFT}, hard cap {HARD})" />
-	<string id="RBM_patrol_funds" text="Settlement funds ({POT} on hand, {COST} a man a day)" />
-	<string id="RBM_patrol_guardhouse" text="Guard House" />
-	<string id="RBM_patrol_edict" text="Coastal Guard Edict" />
+	<string id="RBM_patrol_funds" text="Settlement funds ({POT} on hand over the week, {COST} a man a day)" />
 	<string id="RBM_patrol_perk" text="Patrols perk" />
 	<string id="RBM_patrol_min" text="Smallest patrol worth fielding" />
 	<string id="RBM_patrol_cap" text="Most the fief can command (cap {MAX})" />
@@ -204,7 +200,6 @@
 	<string id="RBM_patrol_speed" text="Patrol remounts" />
 	<string id="RBM_patrol_stalled" text="No men to refill it: patrolling short" />
 	<string id="RBM_recruit_tithe" text="Foreign levy" />
-	<string id="RBM_recruit_gear" text="Equipment" />
 	<string id="RBM_recruit_cost_title" text="Recruitment cost" />
 	<string id="RBM_recruit_cost_free" text="Free" />
 	<string id="RBM_wealth_citizen" text="Citizen wealth" />
@@ -246,6 +241,7 @@
 	<string id="RBM_fief_hint_wage" text="Daily wage bill" />
 	<string id="RBM_fief_hint_fief_pays" text="Paid by the fief's treasury" />
 	<string id="RBM_fief_hint_owner_pays" text="Billed to you" />
+	<string id="RBM_fief_hint_village_output" text="{OUTPUT} /day" />
 	<string id="RBM_SPOILS_004" text="Holding the field earns spoils salvaged from the kit left on it, by the enemies you killed and by your own fallen. Nothing is recovered whole: armour is battered, blades are chipped, and a quiver is worth only the arrows still in it. The veterans pick first, and the further beneath a man a piece lies the likelier he is to step over it, so what they overlook falls to greener troops. What his men do not spend on their own upgrades they spend on food and drink in the settlements you stop in." />
 	<!-- Strategic Power Tooltip Strings -->
 	<string id="RBM_POWER_001" text="Power: {ATTACKER_TOTAL} attacking  vs  {DEFENDER_TOTAL} defending" />
@@ -268,7 +264,6 @@
 	<string id="RBM_STR_002" text="Infantry is flanking." />
 	<string id="RBM_STR_003" text="Archers are skirmishing from flanks." />
 	<string id="RBM_STR_004" text="Cavalry is forming a flying wedge in front of infantry." />
-	<string id="RBM_STR_005" text="Skirmish" />
 	<string id="RBM_STR_006" text="Do hit and run on enemy." />
 	<string id="RBM_STR_007" text="Charge at enemy" />
 	<string id="RBM_STR_008" text="Skirmish from {SIDE_STRING} flank" />
@@ -278,6 +273,27 @@
 	<string id="RBM_STR_012" text="Our plan is to bait them with skirmishers then crush them with full force." />
 	<string id="RBM_STR_013" text="Our plan is to form a defensive line with archers on flanks." />
 	<string id="RBM_STR_014" text="Our plan is to charge head-on with our cavalry then crush disorganized formations." />
+	<string id="RBM_STR_015" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are reacting to the enemy." />
+	<string id="RBM_STR_016" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are holding the position." />
+	<string id="RBM_STR_017" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are holding the pass." />
+	<string id="RBM_STR_018" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are forming a hedgehog." />
+	<string id="RBM_STR_019" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are waiting in reserve." />
+	<string id="RBM_STR_021" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are circling and shooting." />
+	<string id="RBM_STR_022" text="Circle the enemy and shoot" />
+	<string id="RBM_STR_023" text="Our plan is to hold a defensive line with infantry guarding its flanks." />
+	<string id="RBM_STR_024" text="Our plan is to hold the pass and let them come to us." />
+	<string id="RBM_STR_025" text="Our plan is to hold the line and keep our best men in reserve for where it breaks." />
+	<string id="RBM_STR_026" text="Our plan is to form a hedgehog and let their cavalry break on our spears." />
+	<string id="RBM_STR_027" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are standing their ground and shooting." />
+	<string id="RBM_STR_028" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} and {?}{\?}{TROOP_NAMES_END} are following the cavalry." />
+	<!-- AI behaviors -->
+	<string id="RBMArcherStand01" text="standing their ground" />
+	<string id="RBMFollowCav01" text="following the cavalry" />
+	<string id="RBMHedgehog01" text="forming a hedgehog" />
+	<string id="RBMHoldChoke01" text="holding the pass" />
+	<string id="RBMHoldPosition01" text="holding the position" />
+	<string id="RBMReact01" text="reacting to the battle" />
+	<string id="RBMReservePlug01" text="waiting in reserve" />
 	<!-- RBMCombat_arrow_visuals.xml Strings -->
 	<string id="RBM_ARR_001" text="Flight Arrows 30 grams" />
 	<string id="RBM_ARR_002" text="Barbed Head Arrows 40 grams" />
@@ -337,6 +353,9 @@
 	<string id="RBM_ARR_056" text="Greased Steel Hardened Barbed Bolts 150 grams" />
 	<string id="RBM_ARR_057" text="Calradian fire arrows" />
 	<string id="RBM_ARR_058" text="Calradian fire bolts" />
+	<string id="RBM_ARR_059" text="Poisoned Repeater Bolts 25 grams" />
+	<string id="RBM_ARR_060" text="Poisoned Repeater Bolts 30 grams" />
+	<string id="RBM_ARR_061" text="Poisoned Repeater Bolts 40 grams" />
 	<!-- RBMCombat_body_armors.xml Strings -->
 	<string id="RBM_ARM_001" text="Double Mail Hauberk" />
 	<string id="RBM_ARM_002" text="Light Lamellar over Mail Armor" />
@@ -347,6 +366,9 @@
 	<string id="RBM_ARM_007" text="Decorated Double Hauberk" />
 	<string id="RBM_ARM_008" text="Heavy Scale Armor over Double Mail" />
 	<string id="RBM_ARM_009" text="Short Lamellar Vest" />
+	<string id="RBM_ARM_010" text="Light Lamellar Shirt" />
+	<string id="RBM_ARM_011" text="Tartan Long Dress" />
+	<string id="RBM_ARM_012" text="Huscarl Hauberk" />
 	<!-- RBMCombat_couched_lances.xml Strings -->
 	<string id="RBM_CLA_001" text="Light Lance Head" />
 	<string id="RBM_CLA_002" text="Tournament Light Lance Head" />
@@ -354,6 +376,7 @@
 	<string id="RBM_CLA_004" text="Tournament Medium Lance Head" />
 	<string id="RBM_CLA_005" text="Heavy Lance Head" />
 	<string id="RBM_CLA_006" text="Thamaskene Steel Leaf Shaped Pike Head" />
+	<string id="RBM_CLA_007" text="Heavy Pilum Handle" />
 	<!-- RBMCombat_gladius.xml Strings -->
 	<string id="RBM_GLA_001" text="Throwing Labryes" />
 	<string id="RBM_GLA_002" text="Huge Throwing Axes" />
@@ -362,8 +385,15 @@
 	<string id="RBM_GLA_005" text="Small Throwing Axes" />
 	<!-- RBMCombat_head_armors.xml Strings -->
 	<string id="RBM_HEA_001" text="Noble Guard Helmet" />
-	<!-- RBMCombat_horse_armors.xml Strings -->
-	<string id="RBM_HAR_001" text="Lamellar Barding" />
+	<string id="RBM_HEA_002" text="Heavy Closed Lancer Helmet" />
+	<string id="RBM_HEA_003" text="Goggled Closed Cataphract Helmet" />
+	<string id="RBM_HEA_004" text="Closed Warlord Helmet over Full Mail" />
+	<string id="RBM_HEA_005" text="Knight Helmet with Steel Faceguard" />
+	<string id="RBM_HEA_006" text="Lordly Steel Cap" />
+	<string id="RBM_HEA_007" text="Padded Leather Cape" />
+	<string id="RBM_HEA_008" text="Ornate Steel Cap" />
+	<!-- RBMCombat_leg_armors.xml Strings -->
+	 <string id="RBM_LEG_001" text="Huscarl Plated Boots" />
 	<!-- RBMCombat_item_modifiers.xml Strings -->
 	<string id="RBM_MOD_001" text="Damaged" />
 	<string id="RBM_MOD_002" text="Highly Damaged" />
@@ -393,6 +423,8 @@
 	<string id="RBM_LAN_017" text="Eastern Polesword" />
 	<string id="RBM_LAN_018" text="Western Pike" />
 	<string id="RBM_LAN_019" text="Light Menavlion" />
+	<string id="RBM_LAN_020" text="Heavy Pilum" />
+	<string id="RBM_LAN_021" text="Warrazor" />
 	<!-- RBMCombat_ranged.xml Strings -->
 	<string id="RBM_RAN_001" text="330 Pound Eastern Crossbow" />
 	<string id="RBM_RAN_002" text="300 Pound Eastern Crossbow" />
@@ -553,6 +585,9 @@
 	<string id="RBM_OVH_038" text="Jawwal Slinger" />
 	<string id="RBM_OVH_039" text="Jawwal Master Slinger" />
 	<string id="RBM_OVH_040" text="Mercenary Elite Slinger" />
+	<string id="RBM_OVH_041" text="Sturgian Strzelcy" />
+	<string id="RBM_OVH_042" text="Sturgian Heavy Strzelcy" />
+	<string id="RBM_OVH_043" text="Vlandian Melee Cavalry" />
 	<!-- Trade Good Repricing Strings -->
 	<!-- Inventory Weight Column Strings -->
 	<string id="RBM_CON_105" text="Inventory Weight Column" />
@@ -609,10 +644,8 @@
 	<!-- Combat Toggle Restart Notice Strings -->
 	<string id="RBM_RESTART_001" text="Restart Required" />
 	<string id="RBM_RESTART_002" text="RBM Combat was changed. Everything else takes effect the next time you start or load a game, but RBM's spear and weapon animation parameters are only read when Bannerlord starts. Restart the game for them to match the new setting." />
-	<string id="RBM_RESTART_003" text="OK" />
 	<!-- Title Screen Changelog Badge and Viewer Strings -->
 	<string id="RBM_CHG_001" text="RBM Changelog" />
-	<string id="RBM_CHG_002" text="Close" />
 	<string id="RBM_CHG_003" text="The changelog file was not found. It should be CHANGELOG.md in the RBM module folder." />
 	<string id="RBM_CHG_004" text="The changelog has no version entries." />
 	<string id="RBM_CHG_005" text="The changelog could not be read." />
@@ -635,6 +668,16 @@
 	<string id="RBM_DBG_013" text="For each battle or other mission, writes to logs/troopperks next to the config which perks from the troop perks file the game actually checked for the troops that fought: perks that took effect (how often, and which game code asked), perks checked where their effect does not apply, and perks never checked, which had no effect. For testing the troop perks file. Needs Troop Perks and RBM Combat on. Takes effect from the next battle. Default off." />
 	<string id="RBM_DBG_014" text="Garrison Refill Logging" />
 	<string id="RBM_DBG_015" text="Writes the garrison-refill AI to logs/garrison next to the config: depleted lords sent to their own surplus garrisons, the troops those garrisons hand over, and AI armies forming and dispersing. Needs RBM Campaign on. Default off." />
+	<string id="RBM_DBG_BUDGET_LOG" text="Party Budget Logging" />
+	<string id="RBM_DBG_BUDGET_LOG_HINT" text="Writes the AI lords' party budgets to logs/partybudget next to the config: once a day per clan, its gold on hand, steady income, daily wage budget and each war party's share of it, and once a day per clan leader, whether he could raise an army (his party's strength, food, influence, and the parties he could call). Needs RBM Campaign on. Default off." />
+	<string id="RBM_DBG_DEEPWATER_LOG" text="Deep Water Path Logging" />
+	<string id="RBM_DBG_DEEPWATER_LOG_HINT" text="For each field battle, writes to logs/deepwater next to the config how much of the map was blocked as deep water and how deep it was, whether the two armies could still reach each other, the water depth where soldiers started and stopped swimming, and any soldier stuck in the water. For tuning Deep water blocks AI paths. Needs that setting and RBM AI on. Takes effect from the next battle. Default off." />
+	<string id="RBM_DBG_MERC_LOG" text="Mercenary Companies Logging" />
+	<string id="RBM_DBG_MERC_LOG_HINT" text="Writes the mercenary companies to logs/mercenaries next to the config: companies created, respawned and destroyed, where they roam and what they hire, every contract (hire, daily pay, end and the reason) and which companies an AI army passed over and why. Needs Mercenary Companies on. Default off." />
+	<string id="RBM_DBG_STUCK_LOG" text="Stuck Party Logging" />
+	<string id="RBM_DBG_STUCK_LOG_HINT" text="Writes to logs/stuckparties next to the config every map party (lords, caravans, villagers, fleets) that has a destination but has not moved for a day: where it is, where it is trying to go, whether it is at sea or heading for a port, its ships, and whether the game found a path. A second line when it moves again. For reporting parties stuck on coasts. Needs RBM Campaign on. Default off." />
+	<string id="RBM_DBG_TERRAIN_LOG" text="Battle Terrain Logging" />
+	<string id="RBM_DBG_TERRAIN_LOG_HINT" text="For each field battle, writes to logs/terrain next to the config how the AI reads the battlefield once the armies are deployed: heights and slopes between the armies, frontages, open ground and obstacles, narrow gaps, flanking routes, hills, charge run-ups, fields of fire, weather and a label for the kind of ground. Needs RBM AI on. Takes effect from the next battle. Default off." />
 	<!-- Spectate Strings -->
 	<string id="RBM_CON_099" text="Spectate AI Battles" />
 	<string id="RBM_CON_101" text="Spectate Minimum Troops Per Side" />
@@ -643,10 +686,11 @@
 	<string id="RBM_SPECTATE_002" text="Two armies have met in the field. You may watch the fight from a free camera, with both sides under their own commanders. Choose whose lines to watch it from.{newline}{newline}This is an observation only: the battle on the map resolves on its own, and nothing you see here changes it." />
 	<string id="RBM_SPECTATE_003" text="Watch" />
 	<string id="RBM_SPECTATE_004" text="Ignore" />
-	<string id="RBM_SPECTATE_005" text="Attackers: {NAME} ({COUNT} men Â· power {POWER})" />
-	<string id="RBM_SPECTATE_006" text="Defenders: {NAME} ({COUNT} men Â· power {POWER})" />
+	<string id="RBM_SPECTATE_005" text="Attackers: {NAME} ({COUNT} men · power {POWER})" />
+	<string id="RBM_SPECTATE_006" text="Defenders: {NAME} ({COUNT} men · power {POWER})" />
 	<string id="RBM_SPECTATE_007" text="Watch this assault?" />
 	<string id="RBM_SPECTATE_008" text="An army is storming the walls. You may watch the assault from a free camera, with both sides under their own commanders. Choose whose lines to watch it from.{newline}{newline}This is an observation only: the siege on the map resolves on its own, and nothing you see here changes it." />
+	<string id="RBM_SPECTATE_OPEN_FAILED" text="RBM: could not open the spectated battle. {DETAIL}" />
 	<string id="RBM_CAMP_001" text="RBM Campaign: incompatible save" />
 	<string id="RBM_CAMP_002" text="This save was not started with RBM Campaign features enabled.{newline}{newline}The one-time economy setup (settlement treasuries, citizen wealth, village purses and starting prosperity) only runs when a campaign is CREATED with RBM Campaign on, and it cannot be applied to an existing save. This campaign will run with a half-built, unbalanced economy -- markets stuck poor, treasuries and prosperity wrong, spoils and upkeep skewed.{newline}{newline}To get the intended experience, start a NEW campaign with RBM Campaign enabled. If you want to continue playing THIS save, disable the RBM Campaign module in the RBM configuration menu and reload the save." />
 	<string id="RBM_CAMP_ROLE_000" text="RBM Campaign: you are an adventurer" />
@@ -672,6 +716,9 @@
 	<string id="RBM_WS_002" text="Master Assassin Armor" />
 	<string id="RBM_WS_003" text="Master Assassin Cape" />
 	<string id="RBM_WS_004" text="Calradian Liquid Fire" />
+	<string id="RBM_WS_005" text="Berserker Reinforced Cloak" />
+	<string id="RBM_WS_006" text="Gilded Noble Armor" />
+	<string id="RBM_WS_007" text="Mariner Leather Gambeson" />
 	<!-- RBMEconomy_trade_goods.xml Strings -->
 	<string id="RBM_E_001" text="Plain Ceramic{@Plural}plain ceramics{\@}"	/>
 	<string id="RBM_E_002" text="Decorated Pottery{@Plural}crates of decorated pottery{\@}"	/>
@@ -719,7 +766,6 @@
 	<string id="RBM_LEDGER_H_WORKSHOPS" text="Workshops" />
 
 	<!-- Ledger: strings the code has always used but this file never listed -->
-	<string id="RBM_LEDGER_CLOSE" text="Close" />
 	<string id="RBM_LEDGER_CONSUMED" text="Consumed" />
 	<string id="RBM_LEDGER_DAY" text="day" />
 	<string id="RBM_LEDGER_DELIVERED_HDR" text="Delivered by villagers" />
@@ -753,11 +799,14 @@
 	<string id="RBM_LEDGER_SRC_GARRISON_FOOD" text="Garrison food" />
 	<string id="RBM_LEDGER_SRC_GARRISON_RECRUIT" text="Garrison recruit kit" />
 	<string id="RBM_LEDGER_SRC_GARRISON_LEVY" text="Garrison men levied by lords" />
+	<string id="RBM_LEDGER_SRC_GARRISON_SUBSIDY" text="Garrison subsidy" />
 	<string id="RBM_LEDGER_SRC_MILITIA" text="Militia upkeep" />
 	<string id="RBM_LEDGER_SRC_PATROL" text="Patrol upkeep" />
 	<string id="RBM_LEDGER_SRC_PATROL_RECRUIT" text="Patrol kit" />
 	<string id="RBM_LEDGER_SRC_ADMIN" text="Administration" />
 	<string id="RBM_LEDGER_SRC_CONSTRUCTION" text="Construction" />
+	<string id="RBM_LEDGER_SRC_BUILD_MATERIALS" text="Build materials" />
+	<string id="RBM_LEDGER_SRC_CONSTRUCTION_TOOLS" text="Construction tools" />
 	<string id="RBM_LEDGER_SRC_BOOST" text="Construction labour" />
 	<string id="RBM_LEDGER_SRC_RECRUIT" text="Recruit fees" />
 	<string id="RBM_LEDGER_SRC_TOWN_ARMS" text="Volunteer kit" />
@@ -768,7 +817,10 @@
 	<string id="RBM_LEDGER_SRC_CARAVAN_INVEST" text="Caravan investment" />
 	<string id="RBM_LEDGER_SRC_CARAVAN_REPAY" text="Caravan repayment" />
 	<string id="RBM_LEDGER_SRC_WEALTH_TAX" text="Wealth tax" />
+	<string id="RBM_LEDGER_SRC_MINTING" text="Minting" />
+	<string id="RBM_LEDGER_SRC_NOTABLE_WEALTH" text="Notable wealth" />
 	<string id="RBM_LEDGER_SRC_RANSOM" text="Prisoner ransom" />
+	<string id="RBM_LEDGER_SRC_PRISON_LABOUR" text="Prison labour" />
 	<string id="RBM_LEDGER_SRC_EXECUTION" text="Executed captives' kit" />
 	<string id="RBM_LEDGER_SRC_WORKSHOP_WAGES" text="Workshop wages" />
 	<string id="RBM_LEDGER_SRC_CASTLE_INCOME" text="Castle income" />
@@ -802,8 +854,6 @@
 	<string id="RBM_LEDGER_PROD_HINT_TOTAL" text="Total" />
 	<string id="RBM_LEDGER_SUPPLY" text="stock" />
 	<string id="RBM_LEDGER_TAB_OVERVIEW" text="Overview" />
-	<string id="RBM_LEDGER_TAB_TOWNS" text="Towns" />
-	<string id="RBM_LEDGER_TAB_VILLAGES" text="Villages" />
 	<string id="RBM_LEDGER_TIER_BASIC" text="Basic" />
 	<string id="RBM_LEDGER_TIER_INACTIVE" text="(tier not demanded yet)" />
 	<string id="RBM_LEDGER_TIER_LUXURY" text="Luxury" />
@@ -827,6 +877,59 @@
 	<string id="RBM_LEDGER_WANTED" text="Wanted" />
 	<string id="RBM_LEDGER_WS_CONSUMED_HDR" text="Consumed / day" />
 	<string id="RBM_LEDGER_WS_PRODUCED_HDR" text="Produced / day" />
+
+	<!-- Ledger: clan finances -->
+	<string id="RBM_LEDGER_TAB_CLAN_FINANCES" text="Clan finances" />
+	<string id="RBM_LEDGER_H_CF_BOUGHT" text="Bought" />
+	<string id="RBM_LEDGER_H_CF_EXPENSES" text="Expenses" />
+	<string id="RBM_LEDGER_H_CF_GOLD" text="Gold" />
+	<string id="RBM_LEDGER_H_CF_INCOME" text="Income" />
+	<string id="RBM_LEDGER_H_CF_ITEM" text="Goods traded" />
+	<string id="RBM_LEDGER_H_CF_NET" text="Net" />
+	<string id="RBM_LEDGER_H_CF_PAID" text="Paid" />
+	<string id="RBM_LEDGER_H_CF_RECEIVED" text="Received" />
+	<string id="RBM_LEDGER_H_CF_SOLD" text="Sold" />
+	<string id="RBM_LEDGER_H_CF_SOURCE" text="Source" />
+	<string id="RBM_LEDGER_CF_ADJ" text="Daily gold change, unlisted part" />
+	<string id="RBM_LEDGER_CF_ADJ_NOTE" text="What the daily gold change moved beyond its listed lines: rounding, a bill your purse could not pay in full, or a wage taken straight from your purse." />
+	<string id="RBM_LEDGER_CF_APPLY" text="Daily gold change" />
+	<string id="RBM_LEDGER_CF_APPLY_NOTE" text="The daily gold change, whose lines could not be read." />
+	<string id="RBM_LEDGER_CF_BOUGHT" text="Goods bought" />
+	<string id="RBM_LEDGER_CF_CLOSING" text="Closing balance: {GOLD}" />
+	<string id="RBM_LEDGER_CF_ELSEWHERE" text="Also {GOLD} to or from other clan members' purses, not counted here (it reaches you through party income)." />
+	<string id="RBM_LEDGER_CF_EMPTY" text="Nothing recorded yet." />
+	<string id="RBM_LEDGER_CF_EV_BLOOD_MONEY" text="Blood money" />
+	<string id="RBM_LEDGER_CF_EV_COMPANION" text="Companions' share of spoils" />
+	<string id="RBM_LEDGER_CF_EV_LEADER_CUT" text="Leader's cut of spoils" />
+	<string id="RBM_LEDGER_CF_EV_MERC_HIRE" text="Mercenary company hire fees" />
+	<string id="RBM_LEDGER_CF_EV_MERC_PAY" text="Mercenary companies' pay" />
+	<string id="RBM_LEDGER_CF_EV_MINTING" text="Mint cuts" />
+	<string id="RBM_LEDGER_CF_EV_SHIP_SCRAP" text="Ship scrap" />
+	<string id="RBM_LEDGER_CF_EV_UPGRADE" text="Promotions paid in gold" />
+	<string id="RBM_LEDGER_CF_HINT_HDR" text="{NAME}, last {DAYS} days" />
+	<string id="RBM_LEDGER_CF_HL_AVG" text="Average per day: {NET}" />
+	<string id="RBM_LEDGER_CF_HL_GOLD" text="Gold: {GOLD}" />
+	<string id="RBM_LEDGER_CF_HL_NET" text="Net over {DAYS} days: {NET}" />
+	<string id="RBM_LEDGER_CF_INTRO" text="What actually happened to your gold over the last {DAYS} days: the daily finance lines from the gold tooltip, one-off payments as they happened, your own trading, and Other for everything no line names (loot, quests, ransoms, gambling). Each day's income minus its expenses is its real change in gold. This is a record of the past; it is not part of the daily gold change or Expected Gold." />
+	<string id="RBM_LEDGER_CF_M_EXPENSES" text="Expenses" />
+	<string id="RBM_LEDGER_CF_M_GOLD" text="Gold" />
+	<string id="RBM_LEDGER_CF_M_INCOME" text="Income" />
+	<string id="RBM_LEDGER_CF_M_NET" text="Net" />
+	<string id="RBM_LEDGER_CF_NET" text="Net" />
+	<string id="RBM_LEDGER_CF_NET_HDR" text="Change in gold: {NET}" />
+	<string id="RBM_LEDGER_CF_NOW" text="Now: {GOLD}" />
+	<string id="RBM_LEDGER_CF_OPENING" text="Opening balance: {GOLD}" />
+	<string id="RBM_LEDGER_CF_OTHER" text="Other (not itemised)" />
+	<string id="RBM_LEDGER_CF_OTHER_NOTE" text="The rest of the change in your gold: loot, quests, ransoms, gambling, gifts and anything else no line names." />
+	<string id="RBM_LEDGER_CF_PARTIAL" text="Tracking began during this day." />
+	<string id="RBM_LEDGER_CF_SOLD" text="Goods sold" />
+	<string id="RBM_LEDGER_CF_STARTED" text="Tracking began {DAYS} days ago, part-way through that day." />
+	<string id="RBM_LEDGER_CF_STARTED_TODAY" text="Tracking began today." />
+	<string id="RBM_LEDGER_CF_TRADE_ADJ" text="Trade settlement difference" />
+	<string id="RBM_LEDGER_CF_TRADE_ADJ_NOTE" text="The difference between the prices on the trade screen and the gold that actually changed hands, as when a merchant could not pay in full." />
+	<string id="RBM_LEDGER_CF_TRADE_BOUGHT" text="bought {UNITS} for {GOLD}g" />
+	<string id="RBM_LEDGER_CF_TRADE_SOLD" text="sold {UNITS} for {GOLD}g" />
+	<string id="RBM_LEDGER_CF_TRADE_GOODS" text="Trade goods" />
 
 	<!-- Settlement spending bubbles on the campaign map -->
 	<string id="RBM_SPOILS_DRUNK_01" text="drinks away {AMT} denars" />
@@ -1176,9 +1279,7 @@
 	<string id="RBM_CON_113" text="Multiplier on every village's daily output -- its production, warehouse size and production tooltip together. Below 1 throttles the countryside, above 1 floods it. Default 0.50." />
 	<string id="RBM_CON_114" text="Workshop Production" />
 	<string id="RBM_CON_115" text="Multiplier on every workshop's conversion speed -- how fast it turns inputs into outputs -- on top of RBM's prosperity-driven scale. Below 1 slows shops, above 1 speeds them. Default 1.00." />
-	<string id="RBM_FOOD_FARMLANDS" text="Farmlands" />
 	<string id="RBM_FOOD_MARKET" text="Market food" />
-	<string id="RBM_FOOD_PRISONERS" text="Prisoners" />
 	<string id="RBM_FOOD_SHORTAGE" text="Unmet rations" />
 	<string id="RBM_PROSPERITY_HEARTH" text="Countryside support" />
 	<string id="RBM_PROSPERITY_HUNGER" text="Hunger" />
@@ -1186,7 +1287,6 @@
 	<string id="RBM_hearth_overcapacity" text="Over land capacity" />
 	<string id="RBM_land_capacity_label" text="Land capacity" />
 	<string id="RBM_STARVE_001" text="{DEAD} of your wounded have died of hunger." />
-	<string id="RBM_VILLAGE_WAREHOUSE" text="Warehouse" />
 	<string id="RBM_WORKSHOP_SCALE" text="Workshop share" />
 	<string id="RBM_construction_reserve" text="Construction reserve" />
 	<string id="RBM_construction_spend" text="Construction spend (daily)" />
@@ -1319,12 +1419,61 @@
 	<string id="RBM_CFG_AIM_ARC_HINT" text="Experimental. While you draw a bow or crossbow or wind up a sling, shows the predicted flight of the missile as a dotted arc with a marker where it will land. Uses the same launch speed and air drag the real shot flies with. In third person, when you aim up the camera also lifts and tilts down so the landing point of a high shot stays on screen; where you aim is unchanged, and the crosshair is hidden while the camera is moved (the arc shows the aim). Also covers javelins, throwing axes, throwing knives and stones. Player only. Needs RBM Combat. Default off." />
 	<string id="RBM_CFG_TROOP_PERKS" text="Troop Perks" />
 	<string id="RBM_CFG_TROOP_PERKS_HINT2" text="Lets regular soldiers have hero perks, listed per troop in the mod's troop perks file (rbm_troop_perks.xml). Only personal perks have an effect, in battle and in auto-resolve (which also needs its Auto Resolve Perks setting and counts the perks it can model). A troop's perks are listed in its tooltip and on its encyclopedia page. The perks need RBM Combat. This setting also shows a troop's tooltip when you hover its row on the party screen (needs RBM Campaign; that hover only follows a change after a game restart). Default on." />
-	<string id="RBM_TROOP_PERKS_001" text="Perks" />
 	<string id="RBM_PERK_ARROWCATCHER_P" text="Blocking projectiles with your shield costs {POSTURE}% less posture and stamina, the shield takes {SHIELD}% less damage from them, and pila punch {PILUM}% less through it." />
 	<string id="RBM_PERK_ARROWCATCHER_C" text="Troops in your formation: blocking projectiles with a shield costs {POSTURE}% less posture and stamina, the shield takes {SHIELD}% less damage from them, and pila punch {PILUM}% less through it." />
 	<string id="RBM_CFG_CAMPAIGN_HINT" text="Master switch for RBM's campaign overhaul: the troop spoils economy, wages and upkeep, settlement wealth, village and town production, caravans, equipment-based troop power, and RBM's additions to the campaign screens. Off returns the campaign to the base game and every option in this section stops working. Detailed Auto Resolve has its own section and is not affected. The screen additions only follow a change after a game restart. Default on." />
 	<string id="RBM_CFG_SIM_HIT_DETAIL_HINT" text="Adds every simulated blow to the auto-resolve log -- thousands of lines for a big battle. Needs Detailed Auto Resolve and Detailed Auto Resolve Logging on. Default off." />
 	<string id="RBM_CFG_POWER_LOG_HINT" text="Once a day, writes every party's troop power breakdown to logs/powerCalculation next to the config: its commander's perks and each troop stack's power per man. Needs Equipment Based Troop Power and RBM Combat on. Default off." />
 
+	<!-- Module and save messages -->
+	<string id="RBM_FAST_FORWARD_STATUS" text="Vroom = {STATUS}" />
+	<string id="RBM_SAVE_ROSTER_REPAIRED" text="RBM: repaired {COUNT} corrupted troop stack(s) in this save." />
+	<string id="RBM_WS_MISSING_DESCRIPTION" text="RBM War Sails submod is required when using both RBM and the War Sails DLC. Please install and enable the RBM War Sails submod to avoid potential issues, like Nords having no weapons etc." />
+	<string id="RBM_WS_MISSING_TITLE" text="RBM War Sails submodule is missing!" />
+
+	<!-- Construction -->
+	<string id="RBM_CONSTRUCTION_GOVERNOR_PERKS_MARKET" text="Governor, perks and market" />
+	<string id="RBM_CONSTRUCTION_LABOUR" text="Labour available" />
+	<string id="RBM_CONSTRUCTION_MASONS" text="Masons" />
+	<string id="RBM_CONSTRUCTION_MATERIALS" text="Materials" />
+	<string id="RBM_CONSTRUCTION_RESERVE_HINT" text="The reserve pays for all building work at one denar per point of construction. Up to {CAP} points of labour are available a day; the fief adds {SHARE}% of its treasury to the reserve daily." />
+	<string id="RBM_CONSTRUCTION_TOOLS_SHORTAGE" text="Tools shortage" />
+
+	<!-- mercenary companies -->
+	<string id="RBM_merc_cart_gold" text="Mercenary hire: {CART} / {GOLD} denars" />
+	<string id="RBM_merc_cart_gold_short" text="Mercenary hire: {CART} / {GOLD} denars (not enough gold)" />
+	<string id="RBM_merc_cart_no_gold" text="You do not have enough gold to hire these mercenary companies." />
+	<string id="RBM_merc_idle_half_pay" text="Idle mercenary half pay" />
+	<string id="RBM_merc_name_aserai_0" text="The Desert Lances" />
+	<string id="RBM_merc_name_aserai_1" text="The Sons of the Dunes" />
+	<string id="RBM_merc_name_battania_0" text="The Wolves of the Glen" />
+	<string id="RBM_merc_name_battania_1" text="The Oakshield Band" />
+	<string id="RBM_merc_name_empire_0" text="The Gilded Spears" />
+	<string id="RBM_merc_name_empire_1" text="The Free Legion" />
+	<string id="RBM_merc_name_fallback" text="{CULTURE} Free Company" />
+	<string id="RBM_merc_name_khuzait_0" text="The Grey Riders" />
+	<string id="RBM_merc_name_khuzait_1" text="The Steppe Arrows" />
+	<string id="RBM_merc_name_nord_0" text="The Sea Wolves" />
+	<string id="RBM_merc_name_nord_1" text="The Raven Band" />
+	<string id="RBM_merc_name_sturgia_0" text="The Bear Company" />
+	<string id="RBM_merc_name_sturgia_1" text="The Northern Axes" />
+	<string id="RBM_merc_name_vlandia_0" text="The Free Lances" />
+	<string id="RBM_merc_name_vlandia_1" text="The Black Company" />
+	<string id="RBM_merc_pay_line" text="Mercenary company: {NAME}" />
+	<string id="RBM_merc_row_price_daily" text="Hire {PRICE}, then {DAILY}/day" />
+	<string id="RBM_troop_group" text="{TYPE}, tier {TIER}" />
+	<string id="rbm_garr_auto_off" text="Held — auto-recruitment disabled" />
+
+	<!-- Configuration -->
+	<string id="RBM_CFG_MERC_COMPANIES" text="Mercenary Companies" />
+	<string id="RBM_CFG_MERC_COMPANIES_HINT" text="Adds two neutral mercenary companies for each main culture. They never join a kingdom on their own: they roam, hunt bandits and hire tavern mercenaries until an army leader pays to take them on, AI lords when they gather an army and you from the army management screen, where a company shows its price in gold. A contract lasts until the army breaks up or the leader can no longer pay the daily fee. Switching it off disbands the companies already in a save (within an in-game hour; one in a battle waits for the battle to end), and switching it back on raises new ones. The disbanding needs RBM Campaign on: switch Mercenary Companies off, play an hour, then you may turn RBM Campaign off. Default on." />
+	<string id="RBM_CON_161" text="Large Vertical Bars" />
+	<string id="RBM_CON_162" text="Shows your posture and stamina as two large vertical bars at the right edge of the screen, instead of the small bars at the bottom right. Needs RBM Stance, the Posture System and Posture GUI on. Default off." />
+	<string id="RBM_CON_AIREACTIONS_001" text="AI reacts to the battle" />
+	<string id="RBM_CON_AIREACTIONS_002" text="In field battles AI armies watch the fight and answer what happens: a free formation goes to help one of theirs that is attacked, cavalry rides out to meet enemy cavalry going round a flank or at the archers, and free cavalry hits the flank or rear of an enemy formation stuck in melee when the way is open. Off = the battle plan's own moves only. Needs RBM AI on. Default on." />
+	<string id="RBM_CON_DEEPWATER_001" text="Deep water blocks AI paths" />
+	<string id="RBM_CON_DEEPWATER_002" text="In field battles, water about 1 m deep or deeper gets a solid invisible wall at its edge that nobody can pass, you included, and AI formations form up around it instead of standing in it. AI soldiers who still end up on the water side are walked or swum back out to the nearest shore. Arrows and other missiles fly over it. Shallow fords and bridges stay open. If it would cut the two armies off from each other it is switched back off for that battle. Needs RBM AI on. Takes effect from the next battle. Default on." />
+	<string id="RBM_CON_TERRAINTACTICS_001" text="Terrain-aware battle plans" />
+	<string id="RBM_CON_TERRAINTACTICS_002" text="AI armies weigh the battlefield (room to manoeuvre, flank routes, height, water, charge run-up, fields of fire) when choosing a battle plan. Off = culture, commander and army make-up only. Needs RBM AI on. Default on." />
   </strings>
 </base>

@@ -161,7 +161,7 @@ namespace RBMCampaign
             if (_valueLabel != null)
             {
                 _valueLabel.Text = unlimited
-                    ? new TextObject("{=RBM_UPGCAP_UNLIMITED}Unlimited").ToString()
+                    ? new TextObject("{=lC5xsoSh}Unlimited").ToString()
                     : ValueInt.ToString();
             }
         }
@@ -218,7 +218,7 @@ namespace RBMCampaign
             }
             if (_label != null && !_labelSet)
             {
-                _label.Text = new TextObject("{=RBM_UPGCAP_UNLIMITED}Unlimited").ToString();
+                _label.Text = new TextObject("{=lC5xsoSh}Unlimited").ToString();
                 _labelSet = true;
             }
         }

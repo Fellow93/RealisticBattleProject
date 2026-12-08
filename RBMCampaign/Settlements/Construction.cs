@@ -710,14 +710,14 @@ namespace RBMCampaign
 
         // ---------------------------------------------------------------- projection for the UI
 
-        private static readonly TextObject CapText = new TextObject("{=!}Labour available");
-        private static readonly TextObject FreeText = new TextObject("{=!}Prisoners");
-        private static readonly TextObject MaterialText = new TextObject("{=!}Materials");
-        private static readonly TextObject WageText = new TextObject("{=!}Reserve");
-        private static readonly TextObject MasonText = new TextObject("{=!}Masons");
-        private static readonly TextObject ToolsText = new TextObject("{=!}Tools shortage");
-        private static readonly TextObject LoyaltyText = new TextObject("{=!}Loyalty");
-        private static readonly TextObject PerkText = new TextObject("{=!}Governor, perks and market");
+        private static readonly TextObject CapText = new TextObject("{=RBM_CONSTRUCTION_LABOUR}Labour available");
+        private static readonly TextObject FreeText = new TextObject("{=N6QTvjMf}Prisoners");
+        private static readonly TextObject MaterialText = new TextObject("{=RBM_CONSTRUCTION_MATERIALS}Materials");
+        private static readonly TextObject WageText = new TextObject("{=2ckyCKR7}Reserve");
+        private static readonly TextObject MasonText = new TextObject("{=RBM_CONSTRUCTION_MASONS}Masons");
+        private static readonly TextObject ToolsText = new TextObject("{=RBM_CONSTRUCTION_TOOLS_SHORTAGE}Tools shortage");
+        private static readonly TextObject LoyaltyText = new TextObject("{=YO0x7ZAo}Loyalty");
+        private static readonly TextObject PerkText = new TextObject("{=RBM_CONSTRUCTION_GOVERNOR_PERKS_MARKET}Governor, perks and market");
 
         /// <summary>
         /// What the town screen and the days-to-complete estimate should read: today's funded work, by

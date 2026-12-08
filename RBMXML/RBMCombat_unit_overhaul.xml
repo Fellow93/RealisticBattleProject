@@ -12277,7 +12277,7 @@
   <NPCCharacter id="sturgian_hardened_brigand"
                 default_group="HorseArcher"
                 level="21"
-                name="{=VbWtdAWn}Sturgian Strzelcy"
+                name="{=RBM_OVH_041}Sturgian Strzelcy"
                 upgrade_requires="ItemCategory.horse"
                 occupation="Soldier"
                 culture="Culture.sturgia">
@@ -12385,7 +12385,7 @@
   <NPCCharacter id="sturgian_horse_raider"
                 default_group="HorseArcher"
                 level="26"
-                name="{=xnzpQbwQ}Sturgian Heavy Strzelcy"
+                name="{=RBM_OVH_042}Sturgian Heavy Strzelcy"
                 upgrade_requires="ItemCategory.war_horse"
                 occupation="Soldier"
                 culture="Culture.sturgia">
@@ -13778,7 +13778,7 @@
 		id="vlandian_cavalry"
 		default_group="Cavalry"
 		level="26"
-		name="{=QgQfYcSw}Vlandian Melee Cavalry"
+		name="{=RBM_OVH_043}Vlandian Melee Cavalry"
 		upgrade_requires="ItemCategory.war_horse"
 		occupation="Soldier"
 		culture="Culture.vlandia">

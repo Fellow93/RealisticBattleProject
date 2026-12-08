@@ -96,7 +96,6 @@
 	<string id="RBM_STR_002" text="步兵正在夹击。" />
 	<string id="RBM_STR_003" text="射手正在从侧翼发起游击。" />
 	<string id="RBM_STR_004" text="骑兵正于步兵前方构建楔形阵。" />
-	<string id="RBM_STR_005" text="游击" />
 	<string id="RBM_STR_006" text="执行风筝战术！" />
 	<string id="RBM_STR_007" text="冲锋" />
 	<string id="RBM_STR_008" text="在{SIDE_STRING}翼游击" />
@@ -190,8 +189,6 @@
 	<string id="RBM_GLA_005" text="小型飞斧" />
 	<!-- RBMCombat_head_armors.xml Strings -->
 	<string id="RBM_HEA_001" text="贵族守卫头盔" />
-	<!-- RBMCombat_horse_armors.xml Strings -->
-	<string id="RBM_HAR_001" text="扎甲马铠" />
 	<!-- RBMCombat_item_modifiers.xml Strings -->
 	<string id="RBM_MOD_001" text="受损" />
 	<string id="RBM_MOD_002" text="重度受损" />

@@ -184,8 +184,8 @@ namespace RBMCampaign
 
         private static readonly TextObject SpeedText = new TextObject("{=RBM_patrol_speed}Patrol remounts");
         private static readonly TextObject StalledText = new TextObject("{=RBM_patrol_stalled}No men to refill it: patrolling short");
-        private static readonly TextObject GuardHouseText = new TextObject("{=RBM_patrol_guardhouse}Guard House");
-        private static readonly TextObject CoastalEdictText = new TextObject("{=RBM_patrol_edict}Coastal Guard Edict");
+        private static readonly TextObject GuardHouseText = new TextObject("{=OHEiwoHC}Guard House");
+        private static readonly TextObject CoastalEdictText = new TextObject("{=YXzJMHPx}Coastal Guard Edict");
         private static readonly TextObject PatrolsPerkText = new TextObject("{=RBM_patrol_perk}Patrols perk");
         private static readonly TextObject MinSizeText = new TextObject("{=RBM_patrol_min}Smallest patrol worth fielding");
 

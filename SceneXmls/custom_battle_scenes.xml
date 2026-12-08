@@ -1236,12 +1236,12 @@
          is_lords_hall_map="true"></Scene>
 		 
   <Scene id="empire_castle_f"
-         name="empire_castle_f"
+         name="{=Settlements.Settlement.name.castle_EN6}Ataconia Castle"
          terrain="Plain"
          is_siege_map="true"></Scene>
 		 
   <Scene id="empire_castle_g"
-         name="empire_castle_g"
+         name="{=Settlements.Settlement.name.castle_EN9}Mecalovea Castle"
          terrain="Plain"
          is_siege_map="true"></Scene>
 </CustomBattleScenes>

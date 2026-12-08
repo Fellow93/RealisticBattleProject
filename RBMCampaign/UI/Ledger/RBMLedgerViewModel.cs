@@ -41,7 +41,7 @@ namespace RBMCampaign
             _townGroups = new MBBindingList<RBMLedgerTownGroupVM>();
             _factionGroups = new MBBindingList<RBMLedgerFactionGroupVM>();
             TitleText = new TextObject("{=RBM_LEDGER_TITLE}RBM Ledger").ToString();
-            CloseText = new TextObject("{=RBM_LEDGER_CLOSE}Close").ToString();
+            CloseText = new TextObject("{=yQtzabbe}Close").ToString();
             BuildVillages();
             BuildTowns();
             // The player's gold record (RBMClanFinanceLedger), read once as the screen opens.
@@ -59,12 +59,12 @@ namespace RBMCampaign
                 new TextObject("{=RBM_LEDGER_TAB_OVERVIEW}Overview").ToString(),
                 new TextObject("{=RBM_LEDGER_PLACEHOLDER}This tab is not implemented yet. Statistics will appear here.").ToString());
             AddTab(TabVillages,
-                new TextObject("{=RBM_LEDGER_TAB_VILLAGES}Villages").ToString(),
-                new TextObject("{=RBM_LEDGER_TAB_VILLAGES}Villages").ToString(),
+                new TextObject("{=bC5aMfG0}Villages").ToString(),
+                new TextObject("{=bC5aMfG0}Villages").ToString(),
                 string.Empty);
             AddTab(TabTowns,
-                new TextObject("{=RBM_LEDGER_TAB_TOWNS}Towns").ToString(),
-                new TextObject("{=RBM_LEDGER_TAB_TOWNS}Towns").ToString(),
+                new TextObject("{=ebbyLN2i}Towns").ToString(),
+                new TextObject("{=ebbyLN2i}Towns").ToString(),
                 string.Empty);
             AddTab(TabClanFinances,
                 new TextObject("{=RBM_LEDGER_TAB_CLAN_FINANCES}Clan finances").ToString(),
@@ -668,11 +668,14 @@ namespace RBMCampaign
             { SettlementWealth.Source.GarrisonFood,   "{=RBM_LEDGER_SRC_GARRISON_FOOD}Garrison food" },
             { SettlementWealth.Source.GarrisonRecruit,"{=RBM_LEDGER_SRC_GARRISON_RECRUIT}Garrison recruit kit" },
             { SettlementWealth.Source.GarrisonLevy,   "{=RBM_LEDGER_SRC_GARRISON_LEVY}Garrison men levied by lords" },
+            { SettlementWealth.Source.GarrisonSubsidy,"{=RBM_LEDGER_SRC_GARRISON_SUBSIDY}Garrison subsidy" },
             { SettlementWealth.Source.Militia,        "{=RBM_LEDGER_SRC_MILITIA}Militia upkeep" },
             { SettlementWealth.Source.Patrol,         "{=RBM_LEDGER_SRC_PATROL}Patrol upkeep" },
             { SettlementWealth.Source.PatrolRecruit,  "{=RBM_LEDGER_SRC_PATROL_RECRUIT}Patrol kit" },
             { SettlementWealth.Source.Admin,          "{=RBM_LEDGER_SRC_ADMIN}Administration" },
             { SettlementWealth.Source.Construction,   "{=RBM_LEDGER_SRC_CONSTRUCTION}Construction" },
+            { SettlementWealth.Source.BuildMaterials, "{=RBM_LEDGER_SRC_BUILD_MATERIALS}Build materials" },
+            { SettlementWealth.Source.ConstructionTools, "{=RBM_LEDGER_SRC_CONSTRUCTION_TOOLS}Construction tools" },
             { SettlementWealth.Source.Boost,          "{=RBM_LEDGER_SRC_BOOST}Construction labour" },
             { SettlementWealth.Source.Recruit,        "{=RBM_LEDGER_SRC_RECRUIT}Recruit fees" },
             { SettlementWealth.Source.TownArms,       "{=RBM_LEDGER_SRC_TOWN_ARMS}Volunteer kit" },
@@ -683,7 +686,10 @@ namespace RBMCampaign
             { SettlementWealth.Source.CaravanInvest,  "{=RBM_LEDGER_SRC_CARAVAN_INVEST}Caravan investment" },
             { SettlementWealth.Source.CaravanRepay,   "{=RBM_LEDGER_SRC_CARAVAN_REPAY}Caravan repayment" },
             { SettlementWealth.Source.WealthTax,      "{=RBM_LEDGER_SRC_WEALTH_TAX}Wealth tax" },
+            { SettlementWealth.Source.Minting,        "{=RBM_LEDGER_SRC_MINTING}Minting" },
+            { SettlementWealth.Source.NotableWealth,  "{=RBM_LEDGER_SRC_NOTABLE_WEALTH}Notable wealth" },
             { SettlementWealth.Source.Ransom,         "{=RBM_LEDGER_SRC_RANSOM}Prisoner ransom" },
+            { SettlementWealth.Source.PrisonLabour,   "{=RBM_LEDGER_SRC_PRISON_LABOUR}Prison labour" },
             { SettlementWealth.Source.Execution,      "{=RBM_LEDGER_SRC_EXECUTION}Executed captives' kit" },
             { SettlementWealth.Source.WorkshopWages,  "{=RBM_LEDGER_SRC_WORKSHOP_WAGES}Workshop wages" },
             { SettlementWealth.Source.CastleIncome,   "{=RBM_LEDGER_SRC_CASTLE_INCOME}Castle income" },

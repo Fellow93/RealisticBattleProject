@@ -96,7 +96,6 @@
 	<string id="RBM_STR_002" text="Piyade taarruz ediyor." />
 	<string id="RBM_STR_003" text="Okçular kanatlardan savaşıyor." />
 	<string id="RBM_STR_004" text="Süvariler, piyadelerin önünde hareketli bir duvar örüyor." />
-	<string id="RBM_STR_005" text="Çatışmaya gir" />
 	<string id="RBM_STR_006" text="Düşmana vur-kaç yap." />
 	<string id="RBM_STR_007" text="Düşmana saldır" />
 	<string id="RBM_STR_008" text="{SIDE_STRING} taraftan saldır" />
@@ -190,8 +189,6 @@
 	<string id="RBM_GLA_005" text="Küçük Fırlatma Baltası" />
 	<!-- RBMCombat_head_armors.xml Strings -->
 	<string id="RBM_HEA_001" text="Soylu Muhafız Miğferi" />
-	<!-- RBMCombat_horse_armors.xml Strings -->
-	<string id="RBM_HAR_001" text="Katmanlı At Zırhı" />
 	<!-- RBMCombat_item_modifiers.xml Strings -->
 	<string id="RBM_MOD_001" text="Hasarlı" />
 	<string id="RBM_MOD_002" text="Ağır Hasarlı" />

@@ -96,7 +96,6 @@
 	<string id="RBM_STR_002" text="歩兵が側面攻撃を実施中" />
 	<string id="RBM_STR_003" text="射手が側面から牽制中" />
 	<string id="RBM_STR_004" text="騎兵が歩兵の前で楔陣を形成中" />
-	<string id="RBM_STR_005" text="前哨戦" />
 	<string id="RBM_STR_006" text="一撃離脱戦術を実施しろ" />
 	<string id="RBM_STR_007" text="突撃せよ" />
 	<string id="RBM_STR_008" text="{SIDE_STRING}側面から攻撃せよ" />
@@ -190,8 +189,6 @@
 	<string id="RBM_GLA_005" text="小さい投擲斧" />
 	<!-- RBMCombat_head_armors.xml Strings -->
 	<string id="RBM_HEA_001" text="貴族の保護板付き兜" />
-	<!-- RBMCombat_horse_armors.xml Strings -->
-	<string id="RBM_HAR_001" text="薄片の馬鎧" />
 	<!-- RBMCombat_item_modifiers.xml Strings -->
 	<string id="RBM_MOD_001" text="傷んだ" />
 	<string id="RBM_MOD_002" text="かなり傷んだ" />
