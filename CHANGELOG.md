@@ -21,6 +21,13 @@
 - Fixed (War Sails): a supply caravan crossing the sea was given a single ship whatever its size, so it was overcrowded, crawled along and was easy prey. It now sails with the same fleet as the culture's trade convoys, with extra ships added until the guards and cargo fit. Caravans already at sea in a saved game get the extra ships when they set off on their next leg. Thanks to kace for the report.
 - Supply and relief caravans leaving the player's own towns no longer get a map tracker pin and banner, which covered the map in markers for a player with many fiefs. The player's own trade caravans are still tracked. Thanks to Ashbee464 for the report.
 
+### Translations
+- Fixed: in a translated game some RBM items and troops showed the name of a different, unmodded one (the Mercenary Elite Slinger appeared as "Hired Crossbow", the Heavy Pilum as "Pilum", the Sturgian Strzelcy as "Sturgian Hardened Brigand" and so on), and some names could not be translated at all. Thanks to DivineOblivion.
+- More text can be translated: the construction tooltip, the clan finances tab of the ledger, mercenary companies, the newer settings and several popups and messages. Labels the unmodded game already has (OK, Close, Barracks, Prisoners and the like) now use its own translation.
+- Fixed: six settlement ledger lines (Minting, Build materials, Construction tools, Garrison subsidy, Prison labour, Notable wealth) showed an internal name instead of a label.
+- Fixed: the siege scenes of Ataconia Castle and Mecalovea Castle showed an internal name, or the wrong castle's name in a translated game, in the custom battle scene list.
+- For translators: names in the auto-resolve battle chronicle can take grammatical case (for example `{VICTIM}{.a}`). The English template lists the strings that were missing from it, and the ids of the renamed items and troops changed, so existing translations of those need updating.
+
 ## v4.8.5 (changes since v4.8.4)
 
 ### AI
