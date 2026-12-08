@@ -189,6 +189,14 @@ namespace RBMCampaign
             {
                 return -1;
             }
+            // Repairs saves from before the species check: barding of another species goes back to the baggage.
+            if (isHarness && slotFilled && !FitsMountSpecies(current.Item, slot, lord))
+            {
+                party.Party.ItemRoster.AddToCounts(current, 1);
+                eq[slot] = default(EquipmentElement);
+                current = default(EquipmentElement);
+                slotFilled = false;
+            }
             // A weapon slot is refreshed only by the EXACT weapon class it already holds (two-handed sword ->
             // two-handed sword, bow -> bow, arrows -> arrows), so a loadout's shape never shifts. A weapon with
             // no primary usage we can't classify, so leave it be.
@@ -341,6 +349,10 @@ namespace RBMCampaign
             {
                 return false; // no foreign gear in any slot
             }
+            if (!FitsMountSpecies(item, slot, lord))
+            {
+                return false;
+            }
             if (requiredWeaponClass.HasValue)
             {
                 WeaponComponentData primary = item.PrimaryWeapon;
@@ -350,6 +362,28 @@ namespace RBMCampaign
                 }
             }
             return true;
+        }
+
+        /// <summary>
+        /// Vanilla's inventory rule (SPInventoryVM): a harness must share the mount's monster family. A horse
+        /// harness on a camel, elephant or modded mount floats on the map and crashes the mount mesh build in
+        /// battle. A new mount must be of the ridden one's family too, so the worn harness keeps fitting.
+        /// </summary>
+        private static bool FitsMountSpecies(ItemObject item, EquipmentIndex slot, Hero lord)
+        {
+            if (slot != EquipmentIndex.Horse && slot != EquipmentIndex.HorseHarness)
+            {
+                return true;
+            }
+            Monster ridden = lord.BattleEquipment[EquipmentIndex.Horse].Item?.HorseComponent?.Monster;
+            if (ridden == null)
+            {
+                return true;
+            }
+            int? family = slot == EquipmentIndex.Horse
+                ? item.HorseComponent?.Monster?.FamilyType
+                : item.ArmorComponent?.FamilyType;
+            return family == ridden.FamilyType;
         }
 
         /// <summary>

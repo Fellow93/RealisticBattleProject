@@ -7,6 +7,7 @@
 
 ### Campaign
 - Fixed: a crash when opening a troop screen (reported on a castle garrison) that listed a character with no upgrade data.
+- Fixed ("AI Lords Buy Equipment"): a lord riding a camel, an elephant or a modded mount (such as the dragons in Realm of Thrones) could buy a horse harness, which floated beside the mount on the map and crashed the game when the battle loaded. Lords now only buy barding made for the animal they ride and keep to the same kind of mount. A lord already wearing the wrong harness takes it off at his next town visit. Thanks to Ashbee464 and kace for the reports.
 
 ## v4.8.5 (changes since v4.8.4)
 
