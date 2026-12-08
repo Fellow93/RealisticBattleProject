@@ -13,7 +13,7 @@ namespace RBMCombat
         [HarmonyPatch("DecideMountRearedByBlow")]
         private class DecideMountRearedByBlowPatch
         {
-            private static bool Prefix(ref Mission __instance, Agent attackerAgent, Agent victimAgent, in AttackCollisionData collisionData, WeaponComponentData attackerWeapon, in Blow blow, ref bool __result)
+            private static bool Prefix(Agent attackerAgent, Agent victimAgent, in AttackCollisionData collisionData, WeaponComponentData attackerWeapon, in Blow blow, ref bool __result)
             {
                 //__result = false;
                 //return false;
