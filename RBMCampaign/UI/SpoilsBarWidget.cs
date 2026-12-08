@@ -148,7 +148,7 @@ namespace RBMCampaign
             // A branching troop has an upgrade cost per branch, so one number could only ever describe
             // the branch the template happens to list first. Name them all and let the stockpile speak
             // for itself against each.
-            if (character.UpgradeTargets.Length > 0)
+            if (character.UpgradeTargets != null && character.UpgradeTargets.Length > 0)
             {
                 properties.Add(new TooltipProperty(new TextObject("{=RBM_SPOILS_002}Spoils per Upgrade").ToString(), "", 0,
                     false, TooltipProperty.TooltipPropertyFlags.Title));
@@ -354,7 +354,8 @@ namespace RBMCampaign
         /// </summary>
         private static int GetPrimarySpoilsCost(PartyBase party, CharacterObject character)
         {
-            return character.UpgradeTargets.Length == 0
+            // Null on characters the save system built without running field initializers.
+            return character.UpgradeTargets == null || character.UpgradeTargets.Length == 0
                 ? 0
                 : SpoilsPool.GetSpoilsCostForUpgrade(party, character, character.UpgradeTargets[0]);
         }
