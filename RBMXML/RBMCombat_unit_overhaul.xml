@@ -1931,9 +1931,9 @@
       <equipment slot="Item1"
                  id="Item.oval_shield" />
       <equipment slot="Item3"
-                 id="Item.peasant_hatchet_1_t1" />
+                 id="Item.aserai_sword_1_t2" />
       <equipment slot="Head"
-                 id="Item.desert_cap" />
+                 id="Item.loose_wrapped_desert_helmet" />
       <equipment slot="Body"
                  id="Item.patched_gambeson" />
       <equipment slot="Leg"
@@ -1949,9 +1949,9 @@
       <equipment slot="Item2"
                  id="Item.eastern_javelin_1_t2" />
       <equipment slot="Item3"
-                 id="Item.peasant_hatchet_1_t1" />
+                 id="Item.aserai_axe_2_t2" />
       <equipment slot="Head"
-                 id="Item.trailed_desert_helmet" />
+                 id="Item.open_desert_helmet" />
       <equipment slot="Body"
                  id="Item.patched_gambeson" />
       <equipment slot="Leg"
@@ -2027,7 +2027,7 @@
       <equipment slot="Item3"
                  id="Item.aserai_sword_1_t2" />
       <equipment slot="Head"
-                 id="Item.desert_cap" />
+                 id="Item.loose_wrapped_desert_helmet" />
       <equipment slot="Body"
                  id="Item.desert_padded_cloth" />
       <equipment slot="Leg"
@@ -2067,7 +2067,7 @@
       <equipment slot="Item3"
                  id="Item.southern_small_axe_t2" />
       <equipment slot="Head"
-                 id="Item.desert_cap" />
+                 id="Item.open_desert_helmet" />
       <equipment slot="Body"
                  id="Item.desert_padded_cloth" />
       <equipment slot="Leg"
