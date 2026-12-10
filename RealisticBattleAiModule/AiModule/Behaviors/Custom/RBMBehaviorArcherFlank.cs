@@ -365,8 +365,12 @@ namespace RBMAI
 
         public override TextObject GetBehaviorString()
         {
-            string name = GetType().Name;
-            return GameTexts.FindText("str_formation_ai_sergeant_instruction_behavior_text", name);
+            TextObject behaviorString = base.GetBehaviorString();
+            FormationAI.BehaviorSide side = (_behaviorSide == FormationAI.BehaviorSide.Right || FlankSide == FormationAI.BehaviorSide.Right) ? FormationAI.BehaviorSide.Right
+                : (_behaviorSide == FormationAI.BehaviorSide.Left || FlankSide == FormationAI.BehaviorSide.Left) ? FormationAI.BehaviorSide.Left
+                : FormationAI.BehaviorSide.BehaviorSideNotSet;
+            behaviorString.SetTextVariable("SIDE_STRING", GameTexts.FindText("str_formation_ai_side_strings", side.ToString()));
+            return behaviorString;
         }
     }
 

@@ -11,6 +11,7 @@
 - Fixed: Aserai Vanguard Faris held their lance in both hands with the shield left on the back, and kept re-drawing the lance. They now fight with lance and shield, and throw their javelins as other javelin cavalry does.
 - Fixed: when a lone rider hit an infantry formation that was marching and rode off, the handful of men sent after him never returned. They stood where they were for the rest of the battle, and each new hit-and-run left another group behind. They now give up the chase a few seconds after the rider is gone (after 25 seconds at the latest), rejoin their formation and fight normally again. Thanks to Ihor for the report and the analysis.
 - Fixed: two-handed troops that also carry a shield and throwing weapons (Nord Warfang, Nord Hearthguard and the like) kept swapping between javelin and shield and their two-handed weapon while their formation was ordered to hold fire. Under hold fire they now keep the two-handed weapon in hand. Thanks to Mr Igloo for the report.
+- Fixed: when you led a formation as a sergeant, the order "Skirmish from ... flank" (archers) and "Flank from ... side" (infantry) did not say which side. It now names the left or right flank. Thanks to DivineOblivion for the report.
 
 ### General
 - Fixed: a crash when a tournament match ended while fast-forward (Ctrl+V) was on and the next match did not start right away. Thanks to Sir Tanselot for the report and the analysis.
