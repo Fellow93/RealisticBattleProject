@@ -1900,7 +1900,7 @@
       <skill id="Crossbow"
              value="0" />
       <skill id="Throwing"
-             value="20" />
+             value="25" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.aserai_tribesman" />
@@ -2009,7 +2009,7 @@
       <skill id="Crossbow"
              value="5" />
       <skill id="Throwing"
-             value="40" />
+             value="45" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.aserai_skirmisher" />
@@ -2748,9 +2748,9 @@
       <equipment slot="Item0"
                  id="Item.steppe_war_bow" />
       <equipment slot="Item1"
-                 id="Item.GRE_steppe_arrows" />
+                 id="Item.hardened_80_gr_arrows" />
       <equipment slot="Item2"
-                 id="Item.GRE_steppe_arrows" />
+                 id="Item.hardened_80_gr_arrows" />
       <equipment slot="Item3"
                  id="Item.aserai_mace_4_t4" />
       <equipment slot="Head"
@@ -2768,9 +2768,9 @@
       <equipment slot="Item0"
                  id="Item.steppe_war_bow" />
       <equipment slot="Item1"
-                 id="Item.GRE_steppe_arrows" />
+                 id="Item.hardened_80_gr_arrows" />
       <equipment slot="Item2"
-                 id="Item.GRE_steppe_arrows" />
+                 id="Item.hardened_80_gr_arrows" />
       <equipment slot="Item3"
                  id="Item.aserai_mace_4_t4" />
       <equipment slot="Head"
@@ -2788,9 +2788,9 @@
       <equipment slot="Item0"
                  id="Item.steppe_war_bow" />
       <equipment slot="Item1"
-                 id="Item.GRE_steppe_arrows" />
+                 id="Item.hardened_80_gr_arrows" />
       <equipment slot="Item2"
-                 id="Item.GRE_steppe_arrows" />
+                 id="Item.hardened_80_gr_arrows" />
       <equipment slot="Item3"
                  id="Item.easter_polesword_t4" />
       <equipment slot="Head"
@@ -3032,11 +3032,11 @@
       <skill id="Riding"
              value="20" />
       <skill id="OneHanded"
-             value="40" />
+             value="45" />
       <skill id="TwoHanded"
              value="15" />
       <skill id="Polearm"
-             value="40" />
+             value="45" />
       <skill id="Bow"
              value="15" />
       <skill id="Crossbow"
@@ -3108,7 +3108,7 @@
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="aserai_mameluke_regular"
-                default_group="Cavalry"
+                default_group="HorseArcher"
                 level="16"
                 name="{=LsHFY6p5}Aserai Mamluke Regular"
                 upgrade_requires="ItemCategory.horse"
@@ -3129,11 +3129,11 @@
       <skill id="Polearm"
              value="40" />
       <skill id="Bow"
-             value="30" />
+             value="70" />
       <skill id="Crossbow"
              value="10" />
       <skill id="Throwing"
-             value="70" />
+             value="30" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.aserai_mameluke_cavalry" />
@@ -3145,9 +3145,9 @@
       <equipment slot="Item1"
                  id="Item.bound_desert_round_shield" />
       <equipment slot="Item2"
-                 id="Item.eastern_javelin_2_t3" />
+                 id="Item.steppe_bow" />
       <equipment slot="Item3"
-                 id="Item.eastern_javelin_2_t3" />
+                 id="Item.GRE_bodkin_arrows_c" />
       <equipment slot="Head"
                  id="Item.closed_desert_helmet_with_mail" />
       <equipment slot="Body"
@@ -3169,9 +3169,9 @@
       <equipment slot="Item1"
                  id="Item.bound_desert_round_shield" />
       <equipment slot="Item2"
-                 id="Item.eastern_javelin_2_t3" />
+                 id="Item.steppe_bow" />
       <equipment slot="Item3"
-                 id="Item.eastern_javelin_2_t3" />
+                 id="Item.GRE_bodkin_arrows_c" />
       <equipment slot="Head"
                  id="Item.desert_helmet_with_mail" />
       <equipment slot="Body"
@@ -3193,9 +3193,9 @@
       <equipment slot="Item1"
                  id="Item.bound_desert_round_shield" />
       <equipment slot="Item2"
-                 id="Item.eastern_javelin_2_t3" />
+                 id="Item.steppe_bow" />
       <equipment slot="Item3"
-                 id="Item.eastern_javelin_2_t3" />
+                 id="Item.GRE_bodkin_arrows_c" />
       <equipment slot="Head"
                  id="Item.desert_helmet_with_mail" />
       <equipment slot="Body"
@@ -3227,21 +3227,21 @@
     </face>
     <skills>
       <skill id="Athletics"
-             value="80" />
+             value="65" />
       <skill id="Riding"
              value="110" />
       <skill id="OneHanded"
-             value="85" />
+             value="100" />
       <skill id="TwoHanded"
              value="45" />
       <skill id="Polearm"
              value="45" />
       <skill id="Bow"
-             value="85" />
+             value="100" />
       <skill id="Crossbow"
              value="15" />
       <skill id="Throwing"
-             value="60" />
+             value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.aserai_mameluke_heavy_cavalry" />
@@ -3339,13 +3339,13 @@
       <skill id="Riding"
              value="130" />
       <skill id="OneHanded"
-             value="115" />
+             value="130" />
       <skill id="TwoHanded"
              value="60" />
       <skill id="Polearm"
              value="60" />
       <skill id="Bow"
-             value="115" />
+             value="130" />
       <skill id="Crossbow"
              value="20" />
       <skill id="Throwing"
@@ -3692,7 +3692,7 @@
       <skill id="Riding"
              value="50" />
       <skill id="OneHanded"
-             value="40" />
+             value="60" />
       <skill id="TwoHanded"
              value="5" />
       <skill id="Polearm"
@@ -3786,11 +3786,11 @@
       <skill id="Riding"
              value="80" />
       <skill id="OneHanded"
-             value="60" />
+             value="70" />
       <skill id="TwoHanded"
              value="10" />
       <skill id="Polearm"
-             value="60" />
+             value="70" />
       <skill id="Bow"
              value="30" />
       <skill id="Crossbow"
@@ -3886,7 +3886,7 @@
       <skill id="Riding"
              value="100" />
       <skill id="OneHanded"
-             value="90" />
+             value="100" />
       <skill id="TwoHanded"
              value="15" />
       <skill id="Polearm"
@@ -3986,11 +3986,11 @@
       <skill id="Riding"
              value="150" />
       <skill id="OneHanded"
-             value="120" />
+             value="140" />
       <skill id="TwoHanded"
              value="60" />
       <skill id="Polearm"
-             value="130" />
+             value="140" />
       <skill id="Bow"
              value="50" />
       <skill id="Crossbow"
@@ -4090,11 +4090,11 @@
       <skill id="Riding"
              value="170" />
       <skill id="OneHanded"
-             value="150" />
+             value="160" />
       <skill id="TwoHanded"
              value="60" />
       <skill id="Polearm"
-             value="150" />
+             value="170" />
       <skill id="Bow"
              value="65" />
       <skill id="Crossbow"
