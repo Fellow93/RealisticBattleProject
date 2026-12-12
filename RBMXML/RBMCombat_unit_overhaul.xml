@@ -2069,7 +2069,7 @@
       <equipment slot="Head"
                  id="Item.open_desert_helmet" />
       <equipment slot="Body"
-                 id="Item.desert_padded_cloth" />
+                 id="Item.long_padded_robe" />
       <equipment slot="Leg"
                  id="Item.eastern_leather_boots" />
       <equipment slot="Gloves"
@@ -2262,7 +2262,7 @@
       <skill id="Crossbow"
              value="10" />
       <skill id="Throwing"
-             value="75" />
+             value="85" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.mercenary_4" />
@@ -2282,7 +2282,7 @@
       <equipment slot="Cape"
                  id="" />
       <equipment slot="Body"
-                 id="Item.desert_padded_cloth" />
+                 id="Item.leather_strips_over_padded_robe" />
       <equipment slot="Leg"
                  id="Item.steppe_leather_boots" />
       <equipment slot="Gloves"
@@ -2302,7 +2302,7 @@
       <equipment slot="Cape"
                  id="" />
       <equipment slot="Body"
-                 id="Item.desert_padded_cloth" />
+                 id="Item.aserai_horseman_armor" />
       <equipment slot="Leg"
                  id="Item.steppe_leather_boots" />
       <equipment slot="Gloves"
@@ -2322,7 +2322,7 @@
       <equipment slot="Cape"
                  id="" />
       <equipment slot="Body"
-                 id="Item.desert_padded_cloth" />
+                 id="Item.studded_leather_coat" />
       <equipment slot="Leg"
                  id="Item.steppe_leather_boots" />
       <equipment slot="Gloves"
@@ -3059,7 +3059,7 @@
       <equipment slot="Head"
                  id="Item.open_desert_helmet" />
       <equipment slot="Body"
-                 id="Item.studded_leather_coat" />
+                 id="Item.aserai_horseman_armor" />
       <equipment slot="Leg"
                  id="Item.eastern_leather_boots" />
       <equipment slot="Gloves"
@@ -3095,7 +3095,7 @@
       <equipment slot="Head"
                  id="Item.open_desert_helmet" />
       <equipment slot="Body"
-                 id="Item.studded_leather_coat" />
+                 id="Item.leather_strips_over_padded_robe" />
       <equipment slot="Leg"
                  id="Item.eastern_leather_boots" />
       <equipment slot="Gloves"
