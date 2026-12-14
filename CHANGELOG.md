@@ -6,6 +6,10 @@
 - Fixed: in some builds of the mod the Combat and Tournament modules loaded but changed nothing, so with RBM Combat on, damage and armour behaved as in the unmodded game and the armour penetration messages never appeared. If that was your game, combat will feel very different after this update, as intended. Thanks to agasi-pogosian-september for finding and fixing it.
 - Fixed: the Saddle Horse still had a fixed price of 140 while the other pack animals (Sumpter Horse, Mule, Pack Camel) were priced by RBM's formula, which made it several times cheaper than them in every market. It is now priced the same way as the rest. Thanks to VacheDeMer for the report.
 - Fixed: five "Shoulder Strapped" round shields (Decorated, Highland, Large, Heavy and Reinforced Large) hung on the back instead of on the shoulder like the other shoulder strapped shields.
+- Ranged combat tweaks: Slinging speed buffed, sling accuracy increased, damage of the low end pebbles buffed slightly.
+
+### Unit Overhaul
+- Aserai units buffed, in some cases gear tweaks, in some cases skill increase or both.
 
 ### Battle AI
 - Fixed: Aserai Vanguard Faris held their lance in both hands with the shield left on the back, and kept re-drawing the lance. They now fight with lance and shield, and throw their javelins as other javelin cavalry does.
